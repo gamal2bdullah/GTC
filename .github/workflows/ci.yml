@@ -1,0 +1,65 @@
+# GTC v7 · CI — every push rebuilds the release from source and fails on any regression.
+#
+# It runs the same commands a reader runs, in the same order, including the reproduction proof
+# and the score threshold: a release that cannot be rebuilt here is not a release (A07, CM-14,
+# M03, M11).
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  release:
+    name: build · verify · score
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: system libraries for the PDF and SVG stack
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            libcairo2 libpango-1.0-0 libpangoft2-1.0-0 libharfbuzz0b fonts-dejavu-core
+
+      - name: pinned dependencies
+        run: pip install -r requirements.txt
+
+      - name: build the release
+        run: python3 tools/build.py --root release
+
+      - name: Arabic shaping and font licences
+        run: python3 tools/shape_test.py --json release/EVIDENCE/shape_test.json
+
+      - name: hash every file and derive the BUILD_ID
+        run: python3 tools/manifest.py --root release
+
+      - name: verify — 300 checks, 12 gates, exits non-zero on any failure
+        run: python3 tools/verify.py --root release --json release/EVIDENCE/verify.json
+
+      - name: score — fails below the threshold of 90.0
+        run: python3 tools/score.py --root release --json release/EVIDENCE/score.json
+
+      - name: reproducibility — rebuild in place and compare every byte
+        run: python3 tools/reproduce.py --root release
+
+      - name: the release hash list must verify
+        run: sha256sum -c RELEASE.sha256
+
+      - name: upload the evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gtc-v7-evidence
+          path: |
+            release/EVIDENCE/
+            release/FINAL_REPORT.json
+            release/manifest.json

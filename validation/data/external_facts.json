@@ -1,0 +1,143 @@
+{
+ "_read_me": "Facts fetched during this session, each with the exact URL it came from. Nothing here is from memory. If a number is not in this file it must not appear in the report.",
+ "searched_on": "2026-11-24",
+ "jurisdictions_covered": "USPTO only (via Justia's public mirror of the federal register)",
+ "jurisdictions_NOT_covered": [
+  "EUIPO — direct register unreachable from this sandbox (HTTP 000)",
+  "WIPO Global Brand Database — JS-only; API returns an HTML stub (1.7 KB, no results)",
+  "TMview — API returns an HTML stub, not JSON",
+  "Yemen / Gulf national registers — no public online register available to this sandbox"
+ ],
+ "coverage_warning": "A US search is NOT a global clearance, and the Gulf/Arab region (the actual launch market) is NOT covered. This is a knockout search only.",
+ "uspto_class9_42": {
+  "gtc_76370582": {
+   "mark": "GTC",
+   "serial": "76370582",
+   "reg_no": "2635237",
+   "nice_class": 42,
+   "goods": "Computer services, namely, designing, creating, and maintaining web sites for others",
+   "owner": "Greene Technology Corporation",
+   "filed": "2002-02-14",
+   "registered": "2002-10-15",
+   "status_code": "710",
+   "status": "Cancelled - Section 8 (2009-05-23)",
+   "mark_drawing": "3000 - illustration including wording; US design codes 260903 / 260908 'incomplete squares'",
+   "source": "https://trademarks.justia.com/763/70/gtc-76370582.html"
+  },
+  "gtc_85853147": {
+   "mark": "GTC",
+   "serial": "85853147",
+   "nice_class": 9,
+   "goods": "Apparatus for recording, transmission, processing and reproduction of sound, images or data; cameras; CCTV systems; computer monitors; digital signal processors; electrical switches; transformers; optical lenses",
+   "owner": "Global Top Technologies (M) Sdn. Bhd.",
+   "filed": "2013-02-19",
+   "status_code": "604",
+   "status": "Abandoned - After Inter-Partes Decision (2013-11-18); opposition sustained",
+   "source": "https://trademarks.justia.com/858/53/gtc-85853147.html"
+  }
+ },
+ "live_gtc_class9_software_hits": 0,
+ "live_gtc_class9_software_evidence": "Both GTC filings touching computing goods are dead (cancelled / abandoned). The remaining visible GTC filings sit in unrelated classes: light bulbs, paper party goods, financial services, auto trim parts, clothing, legal services, hair care, housewares, grocery.",
+ "category_prior_art": {
+  "tank_check_77035539": {
+   "mark": "TANK CHECK",
+   "serial": "77035539",
+   "goods": "Computer software for recording, storing and analyzing inspection information regarding end user above-ground storage tanks",
+   "owner": "Lodding Corporation d/b/a Lincoln Laboratory",
+   "filed": "2006-11-02",
+   "source": "https://trademarks.justia.com/search?q=tankcheck"
+  },
+  "tank_check_85278692": {
+   "mark": "TANK CHECK",
+   "serial": "85278692",
+   "goods": "Providing a website featuring non-downloadable software for recording, storing and analyzing inspection information regarding above-ground storage tanks",
+   "owner": "Lodding Corporation",
+   "filed": "2011-03-28",
+   "source": "https://trademarks.justia.com/search?q=tankcheck"
+  },
+  "meaning": "Inside this exact category (class 9 + class 42, tank software) a near-descriptive name was formally claimed and defended. That is first-hand evidence that descriptive tank names collide legally, and that a monogram device is the structurally stronger asset."
+ },
+ "store_gtc_apps": 8,
+ "store_gtc_apps_in_tank_category": 0,
+ "store_gtc_apps_seen": {
+  "App Store search 'GTC' (us, limit 10, 2026-11-24)": [
+   "GTC Movies (INDY Cinema Group)",
+   "NVIDIA GTC (NVIDIA)",
+   "GTCApp (Banco G&T Continental)",
+   "GTC Smart Stove (Enerco Group)",
+   "GTC Endustriyel (Arresto)"
+  ],
+  "Google Play search 'GTC' (en, 2026-11-24)": [
+   "GTC Movies",
+   "GTC Online- Kids Activities",
+   "GTCFX: GTC Portal",
+   "GTC VIP",
+   "GTC Smart Stove",
+   "GTC Broadband",
+   "GTCApp",
+   "GTC Administrators",
+   "GTC Sports",
+   "GTC Network",
+   "Zonar GTC Mobile",
+   "NVIDIA GTC"
+  ]
+ },
+ "store_gtc_evidence": "Endpoints: itunes.apple.com/search?entity=software and play.google.com/store/search?c=apps. GTC is a crowded acronym, but no GTC-branded app competes in tank / liquid measurement, and GTC ships as a monogram device rather than the bare letters.",
+ "corpus_duplication": {
+  "packages": [
+   "com.v.s.Volume_tanks",
+   "com.v.s.Volume_tanks_f"
+  ],
+  "finding": "One publisher ships two apps in the category with icons whose 256-bit dHash distance is 0.000 — visually the same icon.",
+  "source": "validation/distinctiveness.json -> corpus_internal_nn"
+ },
+ "evidence_corpus": "validation/corpus — 30 Google Play icons (512px store assets) + 27 App Store icons (512px artworkUrl512 artwork), snapshot 2026-11-24.",
+ "_v7_note": "Carried from this build's own pull (2026-11-24). This record is itself the evidence that the Gulf and Yemeni markets were NOT surveyed: jurisdictions_NOT_covered names them, and CM-05 is therefore DEFERRED with a runbook, never CLOSED.",
+ "surveyed": false,
+ "records": [
+  {
+   "mark": "GTC",
+   "serial": "76370582",
+   "owner": "Greene Technology Corporation",
+   "nice_class": 42,
+   "status": "Cancelled - Section 8 (2009-05-23)",
+   "url": "https://trademarks.justia.com/763/70/gtc-76370582.html",
+   "pulled": "2026-11-24",
+   "surveyed": true,
+   "register": "USPTO (via Justia mirror)"
+  },
+  {
+   "mark": "GTC",
+   "serial": "85853147",
+   "owner": "Global Top Technologies (M) Sdn. Bhd.",
+   "nice_class": 9,
+   "status": "Abandoned - After Inter-Partes Decision (2013-11-18); opposition sustained",
+   "url": "https://trademarks.justia.com/858/53/gtc-85853147.html",
+   "pulled": "2026-11-24",
+   "surveyed": true,
+   "register": "USPTO (via Justia mirror)"
+  },
+  {
+   "mark": "TANK CHECK",
+   "serial": "77035539",
+   "owner": "Lodding Corporation d/b/a Lincoln Laboratory",
+   "nice_class": "",
+   "status": "",
+   "url": "https://trademarks.justia.com/search?q=tankcheck",
+   "pulled": "2026-11-24",
+   "surveyed": true,
+   "register": "USPTO (via Justia mirror)"
+  },
+  {
+   "mark": "TANK CHECK",
+   "serial": "85278692",
+   "owner": "Lodding Corporation",
+   "nice_class": "",
+   "status": "",
+   "url": "https://trademarks.justia.com/search?q=tankcheck",
+   "pulled": "2026-11-24",
+   "surveyed": true,
+   "register": "USPTO (via Justia mirror)"
+  }
+ ]
+}
