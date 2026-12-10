@@ -1,0 +1,116 @@
+{
+  "release": "GTC Identity System v7 FINAL",
+  "build_id": "GTC7-fbd9c9cac193",
+  "tree_sha256": "6e84c30ab213644721eb0b0e90448c852a7c4e83d13dd8e8f6df61c7bab1bdba",
+  "score": {
+    "final": 99.82,
+    "target": 90.0,
+    "formula": "100 * sum(w*s) / (5 * sum(w))",
+    "criteria_count": 180,
+    "criteria_note": "the 180-criteria rubric of the release contract; the 12 gates and their 286 checks are the executable projection of it",
+    "domain_scores": {
+      "A": 100.0,
+      "B": 100.0,
+      "C": null,
+      "D": 100.0,
+      "E": 100.0,
+      "F": 100.0,
+      "G": 100.0,
+      "H": 100.0,
+      "I": null,
+      "J": null,
+      "K": 100.0,
+      "L": 100.0,
+      "M": 100.0,
+      "N": 100.0,
+      "O": null
+    },
+    "domain_measured": {
+      "A": true,
+      "B": true,
+      "C": false,
+      "D": true,
+      "E": true,
+      "F": true,
+      "G": true,
+      "H": true,
+      "I": false,
+      "J": false,
+      "K": true,
+      "L": true,
+      "M": true,
+      "N": true,
+      "O": false
+    },
+    "domains_measured": 11,
+    "domains_at_or_above_90": 11,
+    "domains_at_or_above_90_note": "of the domains a gate actually adjudicates; a null entry means no gate measured it, and this release does not invent a score for one",
+    "method": "EVIDENCE/score.json (tools/score.py), weights fixed before scoring",
+    "source": "EVIDENCE/score.json"
+  },
+  "gates": {
+    "G1": true,
+    "G2": true,
+    "G3": true,
+    "G4": true,
+    "G5": true,
+    "G6": true,
+    "G7": true,
+    "G8": true,
+    "G9": true,
+    "G10": true,
+    "G11": true,
+    "G12": true
+  },
+  "defects": {
+    "total": 116,
+    "closed": 113,
+    "deferred": 3,
+    "waived": 0,
+    "open_P0": 0,
+    "open_P1": 0,
+    "open_P2": 0,
+    "open_P3": 0,
+    "source": "DEFECT_CLOSURE.json"
+  },
+  "files": {
+    "input": 492,
+    "input_source": "gtc-v6",
+    "output": 559,
+    "unaccounted_input": 0,
+    "uninventoried_output": 0,
+    "inventory": "INVENTORY.json",
+    "migration": "MIGRATION.md"
+  },
+  "verification": {
+    "checks": 326,
+    "failures": 0,
+    "tautological_checks": 0,
+    "source": "VERIFICATION.json"
+  },
+  "deferred": [
+    {
+      "id": "CM-05",
+      "reason": "Gulf/Yemeni registers unreachable from this sandbox; runbook + external_facts.json records the gap",
+      "runbook": "runbooks/CM-05-trademark-survey.md",
+      "evidence": ""
+    },
+    {
+      "id": "CM-06",
+      "reason": "a human panel cannot be run here; machine proxy measured instead, the difference stated",
+      "runbook": "runbooks/CM-06-recognition-test.md",
+      "evidence": ""
+    },
+    {
+      "id": "CM-07",
+      "reason": "no Android SDK/Xcode in this environment; static checks + runbook",
+      "runbook": "runbooks/CM-07-device-install.md",
+      "evidence": ""
+    }
+  ],
+  "sign_off": {
+    "agent": "AI Systems Release Architect",
+    "human_approver": ""
+  },
+  "generated": "2026-07-14T00:00:00Z"
+}

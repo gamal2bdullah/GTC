@@ -1,0 +1,13 @@
+{
+  "source": "gtc-v6",
+  "method": "tools/migrate.py compares the v6 tree with the v7 tree path by path; a retired path without a reason aborts the run",
+  "total": 492,
+  "counts": {
+    "KEPT": 422,
+    "TRANSFORMED": 57,
+    "REPLACED": 0,
+    "RETIRED": 13
+  },
+  "unaccounted": 0,
+  "document": "MIGRATION.md"
+}

@@ -1,0 +1,535 @@
+# MIGRATION — every v6 input, classified
+
+Previous release: `gtc-v6/` — **492** files.
+This release: `release/` — **568** files.
+
+The classification is computed by `tools/migrate.py`, which compares the two trees
+and refuses to write this file if a retired path has no stated reason.
+
+| class | count | meaning |
+|---|---|---|
+| KEPT | 422 | same path, same bytes |
+| TRANSFORMED | 57 | same artefact, rebuilt |
+| REPLACED | 0 | re-made by a different mechanism |
+| RETIRED | 13 | removed on purpose, reason below |
+
+## Why things were retired or replaced
+
+- **res-source/** — duplicated android/res byte for byte (V2-56); the app consumes android/res directly
+- **README-AR-v6.md** — one README (V2-65); the AR/EN split let the two drift
+- **README-EN-v6.md** — one README (V2-65)
+- **LIBRARY-AR.md** — documents are English unless bilingual (v7 rule); LIBRARY.md replaces it
+- **GTC-v6-deck.pptx** — regenerated as GTC-v7-deck.pptx from the same modules
+- **GTC-v6-handbook.pdf** — regenerated as GTC-v7-handbook.pdf: A4 on every page, PDF/X-4
+- **preview.html** — regenerated: self-contained data URIs, v7 title (V2-07)
+- **android/splash.md** — replaced by android/SPLASH.md: the Android 12+ contract (V2-54)
+- **FACTS.json** — regenerated; every count is now a glob over the shipped tree (V1-10, V2-42)
+- **docs/** — documentation is regenerated from FACTS by tools/engine/docs7.py (V2-03, B10)
+- **system/** — the system layer is rebuilt from source/tokens.source.json and mark3.py (V2-08)
+- **brand/** — brand assets are regenerated from mark3.py; one geometry, one pen (D05)
+- **android/** — the Android package is re-made: v33 split, intrinsic dp, resource ground (V2-23/24/27)
+- **web/** — web and PWA assets are regenerated from one master per icon family (V2-28, V2-50)
+- **motifs/** — motifs are regenerated from the geometry (O08)
+- **patterns/** — patterns are regenerated from the geometry (O08)
+- **print/** — print PDFs are re-made as DeviceCMYK PDF/X-4 with TrimBox/BleedBox (CM-08)
+- **validation/** — validation evidence is regenerated from the shipped bytes (V1-05, V2-43)
+- **system/tokens/** — tokens are compiled from source/tokens.source.json in 11 dialects (V2-09)
+- **print/** — print PDFs are re-made as DeviceCMYK PDF/X-4 with TrimBox/BleedBox (CM-08, V1-26/27)
+- **android/res/** — the icon package was re-made: v33 split, intrinsic dp, resource ground (V2-23/24/27)
+
+## Every file
+
+| path | class | note |
+|---|---|---|
+| `FACTS.json` | TRANSFORMED | — |
+| `GTC-v6-deck.pptx` | RETIRED | regenerated as GTC-v7-deck.pptx from the same modules |
+| `GTC-v6-handbook.pdf` | RETIRED | regenerated as GTC-v7-handbook.pdf: A4 on every page, PDF/X-4 |
+| `LIBRARY-AR.md` | RETIRED | documents are English unless bilingual (v7 rule); LIBRARY.md replaces it |
+| `README-AR-v6.md` | RETIRED | one README (V2-65); the AR/EN split let the two drift |
+| `README-EN-v6.md` | RETIRED | one README (V2-65) |
+| `android/play-feature-graphic-1024x500.png` | KEPT | — |
+| `android/play-store-512-light.png` | KEPT | — |
+| `android/play-store-512-monochrome.png` | KEPT | — |
+| `android/play-store-512.png` | KEPT | — |
+| `android/res/drawable/ic_launcher_background.xml` | TRANSFORMED | — |
+| `android/res/drawable/ic_launcher_foreground.xml` | TRANSFORMED | — |
+| `android/res/drawable/ic_launcher_monochrome.xml` | TRANSFORMED | — |
+| `android/res/drawable/ic_notification.xml` | TRANSFORMED | — |
+| `android/res/mipmap-anydpi-v26/ic_launcher.xml` | TRANSFORMED | — |
+| `android/res/mipmap-anydpi-v26/ic_launcher_round.xml` | TRANSFORMED | — |
+| `android/res/mipmap-hdpi/ic_launcher.png` | KEPT | — |
+| `android/res/mipmap-hdpi/ic_launcher_round.png` | KEPT | — |
+| `android/res/mipmap-mdpi/ic_launcher.png` | KEPT | — |
+| `android/res/mipmap-mdpi/ic_launcher_round.png` | KEPT | — |
+| `android/res/mipmap-xhdpi/ic_launcher.png` | KEPT | — |
+| `android/res/mipmap-xhdpi/ic_launcher_round.png` | KEPT | — |
+| `android/res/mipmap-xxhdpi/ic_launcher.png` | KEPT | — |
+| `android/res/mipmap-xxhdpi/ic_launcher_round.png` | KEPT | — |
+| `android/res/mipmap-xxxhdpi/ic_launcher.png` | KEPT | — |
+| `android/res/mipmap-xxxhdpi/ic_launcher_round.png` | KEPT | — |
+| `android/splash.md` | KEPT | — |
+| `brand/app-icons/ios/AppIcon-1024.png` | KEPT | — |
+| `brand/app-icons/ios/AppIcon-1024.svg` | KEPT | — |
+| `brand/app-icons/ios/AppIcon-120.png` | KEPT | — |
+| `brand/app-icons/ios/AppIcon-120.svg` | KEPT | — |
+| `brand/app-icons/ios/AppIcon-152.png` | KEPT | — |
+| `brand/app-icons/ios/AppIcon-152.svg` | KEPT | — |
+| `brand/app-icons/ios/AppIcon-167.png` | KEPT | — |
+| `brand/app-icons/ios/AppIcon-167.svg` | KEPT | — |
+| `brand/app-icons/ios/AppIcon-180.png` | KEPT | — |
+| `brand/app-icons/ios/AppIcon-180.svg` | KEPT | — |
+| `brand/app-icons/ios/AppIcon-20.png` | KEPT | — |
+| `brand/app-icons/ios/AppIcon-20.svg` | KEPT | — |
+| `brand/app-icons/ios/AppIcon-29.png` | KEPT | — |
+| `brand/app-icons/ios/AppIcon-29.svg` | KEPT | — |
+| `brand/app-icons/ios/AppIcon-40.png` | KEPT | — |
+| `brand/app-icons/ios/AppIcon-40.svg` | KEPT | — |
+| `brand/app-icons/ios/AppIcon-58.png` | KEPT | — |
+| `brand/app-icons/ios/AppIcon-58.svg` | KEPT | — |
+| `brand/app-icons/ios/AppIcon-60.png` | KEPT | — |
+| `brand/app-icons/ios/AppIcon-60.svg` | KEPT | — |
+| `brand/app-icons/ios/AppIcon-76.png` | KEPT | — |
+| `brand/app-icons/ios/AppIcon-76.svg` | KEPT | — |
+| `brand/app-icons/ios/AppIcon-80.png` | KEPT | — |
+| `brand/app-icons/ios/AppIcon-80.svg` | KEPT | — |
+| `brand/app-icons/ios/AppIcon-87.png` | KEPT | — |
+| `brand/app-icons/ios/AppIcon-87.svg` | KEPT | — |
+| `brand/app-icons/ios/Contents.json` | KEPT | — |
+| `brand/app-icons/macos/icon_1024x1024.png` | KEPT | — |
+| `brand/app-icons/macos/icon_128x128.png` | KEPT | — |
+| `brand/app-icons/macos/icon_16x16.png` | KEPT | — |
+| `brand/app-icons/macos/icon_256x256.png` | KEPT | — |
+| `brand/app-icons/macos/icon_32x32.png` | KEPT | — |
+| `brand/app-icons/macos/icon_512x512.png` | KEPT | — |
+| `brand/app-icons/macos/icon_64x64.png` | KEPT | — |
+| `brand/app-icons/pwa/icon-128.png` | KEPT | — |
+| `brand/app-icons/pwa/icon-144.png` | KEPT | — |
+| `brand/app-icons/pwa/icon-152.png` | KEPT | — |
+| `brand/app-icons/pwa/icon-192.png` | KEPT | — |
+| `brand/app-icons/pwa/icon-256.png` | KEPT | — |
+| `brand/app-icons/pwa/icon-384.png` | KEPT | — |
+| `brand/app-icons/pwa/icon-48.png` | KEPT | — |
+| `brand/app-icons/pwa/icon-512.png` | KEPT | — |
+| `brand/app-icons/pwa/icon-72.png` | KEPT | — |
+| `brand/app-icons/pwa/icon-96.png` | KEPT | — |
+| `brand/app-icons/pwa/manifest.webmanifest` | KEPT | — |
+| `brand/app-icons/pwa-maskable/maskable-128.png` | KEPT | — |
+| `brand/app-icons/pwa-maskable/maskable-144.png` | KEPT | — |
+| `brand/app-icons/pwa-maskable/maskable-152.png` | KEPT | — |
+| `brand/app-icons/pwa-maskable/maskable-192.png` | KEPT | — |
+| `brand/app-icons/pwa-maskable/maskable-256.png` | KEPT | — |
+| `brand/app-icons/pwa-maskable/maskable-384.png` | KEPT | — |
+| `brand/app-icons/pwa-maskable/maskable-48.png` | KEPT | — |
+| `brand/app-icons/pwa-maskable/maskable-512.png` | KEPT | — |
+| `brand/app-icons/pwa-maskable/maskable-72.png` | KEPT | — |
+| `brand/app-icons/pwa-maskable/maskable-96.png` | KEPT | — |
+| `brand/favicons/favicon-1024.png` | KEPT | — |
+| `brand/favicons/favicon-1024.svg` | KEPT | — |
+| `brand/favicons/favicon-128.png` | KEPT | — |
+| `brand/favicons/favicon-128.svg` | KEPT | — |
+| `brand/favicons/favicon-16.png` | KEPT | — |
+| `brand/favicons/favicon-16.svg` | KEPT | — |
+| `brand/favicons/favicon-180.png` | KEPT | — |
+| `brand/favicons/favicon-180.svg` | KEPT | — |
+| `brand/favicons/favicon-24.png` | KEPT | — |
+| `brand/favicons/favicon-24.svg` | KEPT | — |
+| `brand/favicons/favicon-256.png` | KEPT | — |
+| `brand/favicons/favicon-256.svg` | KEPT | — |
+| `brand/favicons/favicon-32.png` | KEPT | — |
+| `brand/favicons/favicon-32.svg` | KEPT | — |
+| `brand/favicons/favicon-48.png` | KEPT | — |
+| `brand/favicons/favicon-48.svg` | KEPT | — |
+| `brand/favicons/favicon-512.png` | KEPT | — |
+| `brand/favicons/favicon-512.svg` | KEPT | — |
+| `brand/favicons/favicon-64.png` | KEPT | — |
+| `brand/favicons/favicon-64.svg` | KEPT | — |
+| `brand/favicons/favicon-96.png` | KEPT | — |
+| `brand/favicons/favicon-96.svg` | KEPT | — |
+| `brand/favicons/favicon-light.svg` | KEPT | — |
+| `brand/favicons/favicon.html` | KEPT | — |
+| `brand/favicons/favicon.svg` | KEPT | — |
+| `brand/gradients/gradients.css` | KEPT | — |
+| `brand/gradients/gtc-copper.svg` | KEPT | — |
+| `brand/gradients/gtc-copper@512.png` | KEPT | — |
+| `brand/gradients/gtc-halo.svg` | KEPT | — |
+| `brand/gradients/gtc-halo@512.png` | KEPT | — |
+| `brand/gradients/gtc-pour.svg` | KEPT | — |
+| `brand/gradients/gtc-pour@512.png` | KEPT | — |
+| `brand/gradients/gtc-shade.svg` | KEPT | — |
+| `brand/gradients/gtc-shade@512.png` | KEPT | — |
+| `brand/gtc-mark-mono.svg` | KEPT | — |
+| `brand/gtc-mark-mono@2x.png` | KEPT | — |
+| `brand/gtc-mark-mono@4x.png` | KEPT | — |
+| `brand/gtc-mark-reverse.svg` | KEPT | — |
+| `brand/gtc-mark-reverse@2x.png` | KEPT | — |
+| `brand/gtc-mark-reverse@4x.png` | KEPT | — |
+| `brand/gtc-mark-white.svg` | KEPT | — |
+| `brand/gtc-mark-white@2x.png` | KEPT | — |
+| `brand/gtc-mark-white@4x.png` | KEPT | — |
+| `brand/gtc-mark.svg` | KEPT | — |
+| `brand/gtc-mark@2x.png` | KEPT | — |
+| `brand/gtc-mark@4x.png` | KEPT | — |
+| `brand/gtc-wordmark-mono.svg` | KEPT | — |
+| `brand/gtc-wordmark-mono@2x.png` | KEPT | — |
+| `brand/gtc-wordmark-mono@4x.png` | KEPT | — |
+| `brand/gtc-wordmark-white.svg` | KEPT | — |
+| `brand/gtc-wordmark-white@2x.png` | KEPT | — |
+| `brand/gtc-wordmark-white@4x.png` | KEPT | — |
+| `brand/gtc-wordmark.svg` | KEPT | — |
+| `brand/gtc-wordmark@2x.png` | KEPT | — |
+| `brand/gtc-wordmark@4x.png` | KEPT | — |
+| `brand/lockups/gtc-endorsed-ar-reverse.svg` | KEPT | — |
+| `brand/lockups/gtc-endorsed-ar-reverse@2x.png` | KEPT | — |
+| `brand/lockups/gtc-endorsed-ar.svg` | KEPT | — |
+| `brand/lockups/gtc-endorsed-ar@2x.png` | KEPT | — |
+| `brand/lockups/gtc-endorsed-reverse.svg` | KEPT | — |
+| `brand/lockups/gtc-endorsed-reverse@2x.png` | KEPT | — |
+| `brand/lockups/gtc-endorsed.svg` | KEPT | — |
+| `brand/lockups/gtc-endorsed@2x.png` | KEPT | — |
+| `brand/lockups/gtc-horizontal-ar-on-navy.png` | KEPT | — |
+| `brand/lockups/gtc-horizontal-ar-reverse.svg` | KEPT | — |
+| `brand/lockups/gtc-horizontal-ar-reverse@2x.png` | KEPT | — |
+| `brand/lockups/gtc-horizontal-ar.svg` | KEPT | — |
+| `brand/lockups/gtc-horizontal-ar@2x.png` | KEPT | — |
+| `brand/lockups/gtc-horizontal-reverse.svg` | KEPT | — |
+| `brand/lockups/gtc-horizontal-reverse@2x.png` | KEPT | — |
+| `brand/lockups/gtc-horizontal.svg` | KEPT | — |
+| `brand/lockups/gtc-horizontal@2x.png` | KEPT | — |
+| `brand/lockups/gtc-mark-reverse.svg` | KEPT | — |
+| `brand/lockups/gtc-mark-reverse@2x.png` | KEPT | — |
+| `brand/lockups/gtc-mark.svg` | KEPT | — |
+| `brand/lockups/gtc-mark@2x.png` | KEPT | — |
+| `brand/lockups/gtc-square-ar-reverse.svg` | KEPT | — |
+| `brand/lockups/gtc-square-ar-reverse@2x.png` | KEPT | — |
+| `brand/lockups/gtc-square-ar.svg` | KEPT | — |
+| `brand/lockups/gtc-square-ar@2x.png` | KEPT | — |
+| `brand/lockups/gtc-square-reverse.svg` | KEPT | — |
+| `brand/lockups/gtc-square-reverse@2x.png` | KEPT | — |
+| `brand/lockups/gtc-square.svg` | KEPT | — |
+| `brand/lockups/gtc-square@2x.png` | KEPT | — |
+| `brand/mark-on-512.png` | KEPT | — |
+| `brand/mark-on-512.svg` | KEPT | — |
+| `brand/mark-variants/gtc-01-primary-on-petrol.svg` | KEPT | — |
+| `brand/mark-variants/gtc-01-primary-on-petrol@1024.png` | KEPT | — |
+| `brand/mark-variants/gtc-02-reverse-on-deep.svg` | KEPT | — |
+| `brand/mark-variants/gtc-02-reverse-on-deep@1024.png` | KEPT | — |
+| `brand/mark-variants/gtc-03-on-chalk.svg` | KEPT | — |
+| `brand/mark-variants/gtc-03-on-chalk@1024.png` | KEPT | — |
+| `brand/mark-variants/gtc-04-on-white.svg` | KEPT | — |
+| `brand/mark-variants/gtc-04-on-white@1024.png` | KEPT | — |
+| `brand/mark-variants/gtc-05-copper-on-chalk.svg` | KEPT | — |
+| `brand/mark-variants/gtc-05-copper-on-chalk@1024.png` | KEPT | — |
+| `brand/mark-variants/gtc-06-copper-lit-on-petrol.svg` | KEPT | — |
+| `brand/mark-variants/gtc-06-copper-lit-on-petrol@1024.png` | KEPT | — |
+| `brand/mark-variants/gtc-07-monochrome-white.svg` | KEPT | — |
+| `brand/mark-variants/gtc-07-monochrome-white@1024.png` | KEPT | — |
+| `brand/mark-variants/gtc-08-monochrome-petrol.svg` | KEPT | — |
+| `brand/mark-variants/gtc-08-monochrome-petrol@1024.png` | KEPT | — |
+| `brand/mark-variants/gtc-09-blank-1c-on-mint.svg` | KEPT | — |
+| `brand/mark-variants/gtc-09-blank-1c-on-mint@1024.png` | KEPT | — |
+| `brand/mark-variants/gtc-10-knockout-on-copper.svg` | KEPT | — |
+| `brand/mark-variants/gtc-10-knockout-on-copper@1024.png` | KEPT | — |
+| `brand/mark-variants/variants.json` | KEPT | — |
+| `brand/plaquettes/door-plate-300x100.png` | KEPT | — |
+| `brand/plaquettes/door-plate-300x100.svg` | KEPT | — |
+| `brand/plaquettes/engraved-plate-600x220.png` | KEPT | — |
+| `brand/plaquettes/engraved-plate-600x220.svg` | KEPT | — |
+| `brand/plaquettes/painted-sign-1200x400.png` | KEPT | — |
+| `brand/plaquettes/painted-sign-1200x400.svg` | KEPT | — |
+| `brand/qr/README.md` | KEPT | — |
+| `brand/qr/gtc-qr-plate.png` | KEPT | — |
+| `brand/qr/gtc-qr-plate.svg` | KEPT | — |
+| `brand/qr/nfc-tap-square-512.png` | KEPT | — |
+| `brand/qr/nfc-tap-square-512.svg` | KEPT | — |
+| `brand/qr/nfc-tap-wide-1024x512.png` | KEPT | — |
+| `brand/qr/nfc-tap-wide-1024x512.svg` | KEPT | — |
+| `brand/social/avatar-1024.png` | KEPT | — |
+| `brand/social/avatar-1024.svg` | KEPT | — |
+| `brand/social/avatar-512.png` | KEPT | — |
+| `brand/social/avatar-512.svg` | KEPT | — |
+| `brand/social/banner-1500x500.png` | KEPT | — |
+| `brand/social/banner-1500x500.svg` | KEPT | — |
+| `brand/social/email-header-600x200.png` | KEPT | — |
+| `brand/social/email-header-600x200.svg` | KEPT | — |
+| `brand/social/linkedin-1584x396.png` | KEPT | — |
+| `brand/social/linkedin-1584x396.svg` | KEPT | — |
+| `brand/social/post-1080.png` | KEPT | — |
+| `brand/social/post-1080.svg` | KEPT | — |
+| `brand/social/profile-400.png` | KEPT | — |
+| `brand/social/profile-400.svg` | KEPT | — |
+| `brand/social/story-1080x1920.png` | KEPT | — |
+| `brand/social/story-1080x1920.svg` | KEPT | — |
+| `brand/social/youtube-2560x1440.png` | KEPT | — |
+| `brand/social/youtube-2560x1440.svg` | KEPT | — |
+| `brand/windows/app-icon-150.png` | KEPT | — |
+| `brand/windows/app-icon-150.svg` | KEPT | — |
+| `brand/windows/app-icon-310.png` | KEPT | — |
+| `brand/windows/app-icon-310.svg` | KEPT | — |
+| `brand/windows/app-icon-44.png` | KEPT | — |
+| `brand/windows/app-icon-44.svg` | KEPT | — |
+| `brand/windows/large-310x310.png` | KEPT | — |
+| `brand/windows/large-310x310.svg` | KEPT | — |
+| `brand/windows/small-71x71.png` | KEPT | — |
+| `brand/windows/small-71x71.svg` | KEPT | — |
+| `brand/windows/splash-620x300.png` | KEPT | — |
+| `brand/windows/splash-620x300.svg` | KEPT | — |
+| `brand/windows/taskbar-mono-16.png` | KEPT | — |
+| `brand/windows/taskbar-mono-24.png` | KEPT | — |
+| `brand/windows/taskbar-mono-32.png` | KEPT | — |
+| `brand/windows/taskbar-mono-48.png` | KEPT | — |
+| `brand/windows/wide-310x150.png` | KEPT | — |
+| `brand/windows/wide-310x150.svg` | KEPT | — |
+| `motifs/aperture-arc.svg` | KEPT | — |
+| `motifs/aperture-arc@512.png` | KEPT | — |
+| `motifs/aperture-ring-open.svg` | KEPT | — |
+| `motifs/aperture-ring-open@512.png` | KEPT | — |
+| `motifs/aperture-ring.svg` | KEPT | — |
+| `motifs/aperture-ring@512.png` | KEPT | — |
+| `motifs/grad-6.svg` | KEPT | — |
+| `motifs/grad-6@512.png` | KEPT | — |
+| `motifs/level-ladder.svg` | KEPT | — |
+| `motifs/level-ladder@512.png` | KEPT | — |
+| `patterns/aperture-120.svg` | KEPT | — |
+| `patterns/aperture-120@1024.png` | KEPT | — |
+| `patterns/aperture-120@512.png` | KEPT | — |
+| `patterns/aperture-field.svg` | KEPT | — |
+| `patterns/aperture-field@1024.png` | KEPT | — |
+| `patterns/aperture-field@512.png` | KEPT | — |
+| `patterns/ascent-24.svg` | KEPT | — |
+| `patterns/ascent-24@1024.png` | KEPT | — |
+| `patterns/ascent-24@512.png` | KEPT | — |
+| `patterns/bar-h-64.svg` | KEPT | — |
+| `patterns/bar-h-64@1024.png` | KEPT | — |
+| `patterns/bar-h-64@512.png` | KEPT | — |
+| `patterns/bar-v-64.svg` | KEPT | — |
+| `patterns/bar-v-64@1024.png` | KEPT | — |
+| `patterns/bar-v-64@512.png` | KEPT | — |
+| `patterns/grain-16.svg` | KEPT | — |
+| `patterns/grain-16@1024.png` | KEPT | — |
+| `patterns/grain-16@512.png` | KEPT | — |
+| `patterns/grain-24.svg` | KEPT | — |
+| `patterns/grain-24@1024.png` | KEPT | — |
+| `patterns/grain-24@512.png` | KEPT | — |
+| `patterns/lattice-64.svg` | KEPT | — |
+| `patterns/lattice-64@1024.png` | KEPT | — |
+| `patterns/lattice-64@512.png` | KEPT | — |
+| `patterns/lattice-96.svg` | KEPT | — |
+| `patterns/lattice-96@1024.png` | KEPT | — |
+| `patterns/lattice-96@512.png` | KEPT | — |
+| `patterns/level-54.svg` | KEPT | — |
+| `patterns/level-54@1024.png` | KEPT | — |
+| `patterns/level-54@512.png` | KEPT | — |
+| `patterns/stave-8.svg` | KEPT | — |
+| `patterns/stave-8@1024.png` | KEPT | — |
+| `patterns/stave-8@512.png` | KEPT | — |
+| `patterns/wave-12.svg` | KEPT | — |
+| `patterns/wave-12@1024.png` | KEPT | — |
+| `patterns/wave-12@512.png` | KEPT | — |
+| `preview.html` | TRANSFORMED | — |
+| `print/business-card-90x55.pdf` | TRANSFORMED | — |
+| `print/invoice-a4.pdf` | TRANSFORMED | — |
+| `print/letterhead-a4.pdf` | TRANSFORMED | — |
+| `res-source/adaptive-foreground-master.svg` | KEPT | — |
+| `res-source/android/ic_launcher_foreground.xml` | RETIRED | duplicated android/res byte for byte (V2-56); the app consumes android/res directly |
+| `res-source/android/ic_launcher_monochrome.xml` | RETIRED | duplicated android/res byte for byte (V2-56); the app consumes android/res directly |
+| `res-source/gtc.icon/res/drawable/ic_launcher_background.xml` | TRANSFORMED | — |
+| `res-source/gtc.icon/res/drawable/ic_launcher_foreground.xml` | TRANSFORMED | — |
+| `res-source/gtc.icon/res/drawable/ic_launcher_monochrome.xml` | TRANSFORMED | — |
+| `res-source/gtc.icon/res/drawable/ic_notification.xml` | TRANSFORMED | — |
+| `res-source/gtc.icon/res/mipmap-anydpi-v26/ic_launcher.xml` | TRANSFORMED | — |
+| `res-source/gtc.icon/res/mipmap-anydpi-v26/ic_launcher_round.xml` | TRANSFORMED | — |
+| `res-source/gtc.icon/res/mipmap-hdpi/ic_launcher.png` | KEPT | — |
+| `res-source/gtc.icon/res/mipmap-hdpi/ic_launcher_round.png` | KEPT | — |
+| `res-source/gtc.icon/res/mipmap-mdpi/ic_launcher.png` | KEPT | — |
+| `res-source/gtc.icon/res/mipmap-mdpi/ic_launcher_round.png` | KEPT | — |
+| `res-source/gtc.icon/res/mipmap-xhdpi/ic_launcher.png` | KEPT | — |
+| `res-source/gtc.icon/res/mipmap-xhdpi/ic_launcher_round.png` | KEPT | — |
+| `res-source/gtc.icon/res/mipmap-xxhdpi/ic_launcher.png` | KEPT | — |
+| `res-source/gtc.icon/res/mipmap-xxhdpi/ic_launcher_round.png` | KEPT | — |
+| `res-source/gtc.icon/res/mipmap-xxxhdpi/ic_launcher.png` | KEPT | — |
+| `res-source/gtc.icon/res/mipmap-xxxhdpi/ic_launcher_round.png` | KEPT | — |
+| `system/colors/Colors.kt` | KEPT | — |
+| `system/colors/Colors.swift` | KEPT | — |
+| `system/colors/colors.tailwind.js` | KEPT | — |
+| `system/colors/gtc.ase` | KEPT | — |
+| `system/colors/gtc.gpl` | KEPT | — |
+| `system/doc-templates/letterhead.docx` | TRANSFORMED | — |
+| `system/doc-templates/memo.docx` | TRANSFORMED | — |
+| `system/doc-templates/report.docx` | TRANSFORMED | — |
+| `system/doc-templates/token-handoff.xlsx` | TRANSFORMED | — |
+| `system/expanded/components.json` | KEPT | — |
+| `system/expanded/design-tokens.dtcg.json` | TRANSFORMED | — |
+| `system/expanded/figma.tokens.json` | KEPT | — |
+| `system/expanded/tailwind.preset.js` | KEPT | — |
+| `system/icons/add-16.svg` | KEPT | — |
+| `system/icons/add-20.svg` | KEPT | — |
+| `system/icons/add-24.svg` | KEPT | — |
+| `system/icons/add-32.svg` | KEPT | — |
+| `system/icons/add.svg` | KEPT | — |
+| `system/icons/bell-16.svg` | KEPT | — |
+| `system/icons/bell-20.svg` | KEPT | — |
+| `system/icons/bell-24.svg` | KEPT | — |
+| `system/icons/bell-32.svg` | KEPT | — |
+| `system/icons/bell.svg` | KEPT | — |
+| `system/icons/calc-16.svg` | KEPT | — |
+| `system/icons/calc-20.svg` | KEPT | — |
+| `system/icons/calc-24.svg` | KEPT | — |
+| `system/icons/calc-32.svg` | KEPT | — |
+| `system/icons/calc.svg` | KEPT | — |
+| `system/icons/chart-16.svg` | KEPT | — |
+| `system/icons/chart-20.svg` | KEPT | — |
+| `system/icons/chart-24.svg` | KEPT | — |
+| `system/icons/chart-32.svg` | KEPT | — |
+| `system/icons/chart.svg` | KEPT | — |
+| `system/icons/convert-16.svg` | KEPT | — |
+| `system/icons/convert-20.svg` | KEPT | — |
+| `system/icons/convert-24.svg` | KEPT | — |
+| `system/icons/convert-32.svg` | KEPT | — |
+| `system/icons/convert.svg` | KEPT | — |
+| `system/icons/export-16.svg` | KEPT | — |
+| `system/icons/export-20.svg` | KEPT | — |
+| `system/icons/export-24.svg` | KEPT | — |
+| `system/icons/export-32.svg` | KEPT | — |
+| `system/icons/export.svg` | KEPT | — |
+| `system/icons/filter-16.svg` | KEPT | — |
+| `system/icons/filter-20.svg` | KEPT | — |
+| `system/icons/filter-24.svg` | KEPT | — |
+| `system/icons/filter-32.svg` | KEPT | — |
+| `system/icons/filter.svg` | KEPT | — |
+| `system/icons/gauge-16.svg` | KEPT | — |
+| `system/icons/gauge-20.svg` | KEPT | — |
+| `system/icons/gauge-24.svg` | KEPT | — |
+| `system/icons/gauge-32.svg` | KEPT | — |
+| `system/icons/gauge.svg` | KEPT | — |
+| `system/icons/history-16.svg` | KEPT | — |
+| `system/icons/history-20.svg` | KEPT | — |
+| `system/icons/history-24.svg` | KEPT | — |
+| `system/icons/history-32.svg` | KEPT | — |
+| `system/icons/history.svg` | KEPT | — |
+| `system/icons/lock-16.svg` | KEPT | — |
+| `system/icons/lock-20.svg` | KEPT | — |
+| `system/icons/lock-24.svg` | KEPT | — |
+| `system/icons/lock-32.svg` | KEPT | — |
+| `system/icons/lock.svg` | KEPT | — |
+| `system/icons/search-16.svg` | KEPT | — |
+| `system/icons/search-20.svg` | KEPT | — |
+| `system/icons/search-24.svg` | KEPT | — |
+| `system/icons/search-32.svg` | KEPT | — |
+| `system/icons/search.svg` | KEPT | — |
+| `system/icons/settings-16.svg` | KEPT | — |
+| `system/icons/settings-20.svg` | KEPT | — |
+| `system/icons/settings-24.svg` | KEPT | — |
+| `system/icons/settings-32.svg` | KEPT | — |
+| `system/icons/settings.svg` | KEPT | — |
+| `system/icons/share-16.svg` | KEPT | — |
+| `system/icons/share-20.svg` | KEPT | — |
+| `system/icons/share-24.svg` | KEPT | — |
+| `system/icons/share-32.svg` | KEPT | — |
+| `system/icons/share.svg` | KEPT | — |
+| `system/icons/sync-16.svg` | KEPT | — |
+| `system/icons/sync-20.svg` | KEPT | — |
+| `system/icons/sync-24.svg` | KEPT | — |
+| `system/icons/sync-32.svg` | KEPT | — |
+| `system/icons/sync.svg` | KEPT | — |
+| `system/icons/tank-16.svg` | KEPT | — |
+| `system/icons/tank-20.svg` | KEPT | — |
+| `system/icons/tank-24.svg` | KEPT | — |
+| `system/icons/tank-32.svg` | KEPT | — |
+| `system/icons/tank.svg` | KEPT | — |
+| `system/icons/user-16.svg` | KEPT | — |
+| `system/icons/user-20.svg` | KEPT | — |
+| `system/icons/user-24.svg` | KEPT | — |
+| `system/icons/user-32.svg` | KEPT | — |
+| `system/icons/user.svg` | KEPT | — |
+| `system/icons/webfont/GLYPHS.md` | KEPT | — |
+| `system/icons/webfont/font-proof.png` | KEPT | — |
+| `system/icons/webfont/gtc-icons.css` | TRANSFORMED | — |
+| `system/icons/webfont/gtc-icons.ttf` | TRANSFORMED | — |
+| `system/pictograms/alert.svg` | KEPT | — |
+| `system/pictograms/alert@192.png` | KEPT | — |
+| `system/pictograms/capacity.svg` | KEPT | — |
+| `system/pictograms/capacity@192.png` | KEPT | — |
+| `system/pictograms/convert.svg` | KEPT | — |
+| `system/pictograms/convert@192.png` | KEPT | — |
+| `system/pictograms/delivery.svg` | KEPT | — |
+| `system/pictograms/delivery@192.png` | KEPT | — |
+| `system/pictograms/fill-level.svg` | KEPT | — |
+| `system/pictograms/fill-level@192.png` | KEPT | — |
+| `system/pictograms/inspect.svg` | KEPT | — |
+| `system/pictograms/inspect@192.png` | KEPT | — |
+| `system/pictograms/install.svg` | KEPT | — |
+| `system/pictograms/install@192.png` | KEPT | — |
+| `system/pictograms/measure-tank.svg` | KEPT | — |
+| `system/pictograms/measure-tank@192.png` | KEPT | — |
+| `system/pictograms/pictograms.html` | KEPT | — |
+| `system/pictograms/pressure.svg` | KEPT | — |
+| `system/pictograms/pressure@192.png` | KEPT | — |
+| `system/pictograms/report.svg` | KEPT | — |
+| `system/pictograms/report@192.png` | KEPT | — |
+| `system/pictograms/safety-rail.svg` | KEPT | — |
+| `system/pictograms/safety-rail@192.png` | KEPT | — |
+| `system/pictograms/scan.svg` | KEPT | — |
+| `system/pictograms/scan@192.png` | KEPT | — |
+| `system/pictograms/schedule.svg` | KEPT | — |
+| `system/pictograms/schedule@192.png` | KEPT | — |
+| `system/pictograms/shed.svg` | KEPT | — |
+| `system/pictograms/shed@192.png` | KEPT | — |
+| `system/pictograms/sync.svg` | KEPT | — |
+| `system/pictograms/sync@192.png` | KEPT | — |
+| `system/pictograms/temperature.svg` | KEPT | — |
+| `system/pictograms/temperature@192.png` | KEPT | — |
+| `system/plates/A1-android-icon.png` | TRANSFORMED | — |
+| `system/plates/A1-android-icon.svg` | TRANSFORMED | — |
+| `system/plates/C1-colour-system.png` | TRANSFORMED | — |
+| `system/plates/C1-colour-system.svg` | TRANSFORMED | — |
+| `system/plates/D1-data-visualisation.png` | TRANSFORMED | — |
+| `system/plates/D1-data-visualisation.svg` | TRANSFORMED | — |
+| `system/plates/H1-corporate.png` | TRANSFORMED | — |
+| `system/plates/H1-corporate.svg` | TRANSFORMED | — |
+| `system/plates/I1-icon-system.png` | TRANSFORMED | — |
+| `system/plates/I1-icon-system.svg` | TRANSFORMED | — |
+| `system/plates/K1-component-kit.png` | TRANSFORMED | — |
+| `system/plates/K1-component-kit.svg` | TRANSFORMED | — |
+| `system/plates/L1-logotype-construction.png` | TRANSFORMED | — |
+| `system/plates/L1-logotype-construction.svg` | TRANSFORMED | — |
+| `system/plates/L2-lockup-anatomy.png` | TRANSFORMED | — |
+| `system/plates/L2-lockup-anatomy.svg` | TRANSFORMED | — |
+| `system/plates/M1-motion.png` | TRANSFORMED | — |
+| `system/plates/M1-motion.svg` | TRANSFORMED | — |
+| `system/plates/T1-type-system.png` | TRANSFORMED | — |
+| `system/plates/T1-type-system.svg` | TRANSFORMED | — |
+| `system/plates/U1-product-ui.png` | TRANSFORMED | — |
+| `system/plates/U1-product-ui.svg` | TRANSFORMED | — |
+| `system/plates/X1-motifs.png` | TRANSFORMED | — |
+| `system/plates/X1-motifs.svg` | TRANSFORMED | — |
+| `system/plates/X2-motif-colour.png` | TRANSFORMED | — |
+| `system/plates/X2-motif-colour.svg` | TRANSFORMED | — |
+| `system/print/business-card-90x55.png` | TRANSFORMED | — |
+| `system/print/business-card-90x55.svg` | TRANSFORMED | — |
+| `system/print/invoice-a4.png` | TRANSFORMED | — |
+| `system/print/invoice-a4.svg` | TRANSFORMED | — |
+| `system/print/letterhead-a4.png` | TRANSFORMED | — |
+| `system/print/letterhead-a4.svg` | TRANSFORMED | — |
+| `system/reports/brand-audit.xlsx` | RETIRED | the system layer is rebuilt from source/tokens.source.json and mark3.py (V2-08) |
+| `system/tokens/Tokens.kt` | RETIRED | the system layer is rebuilt from source/tokens.source.json and mark3.py (V2-08) |
+| `system/tokens/Tokens.swift` | RETIRED | the system layer is rebuilt from source/tokens.source.json and mark3.py (V2-08) |
+| `system/tokens/tokens.css` | RETIRED | the system layer is rebuilt from source/tokens.source.json and mark3.py (V2-08) |
+| `system/tokens/tokens.json` | TRANSFORMED | — |
+| `system/tokens/tokens.scss` | RETIRED | the system layer is rebuilt from source/tokens.source.json and mark3.py (V2-08) |
+| `system/tokens/tokens.xml` | RETIRED | the system layer is rebuilt from source/tokens.source.json and mark3.py (V2-08) |
+| `web/apple-touch-icon-180.png` | KEPT | — |
+| `web/favicon-16.png` | KEPT | — |
+| `web/favicon-180.png` | KEPT | — |
+| `web/favicon-192.png` | KEPT | — |
+| `web/favicon-256.png` | KEPT | — |
+| `web/favicon-32.png` | KEPT | — |
+| `web/favicon-48.png` | KEPT | — |
+| `web/favicon-512.png` | KEPT | — |
+| `web/favicon-96.png` | KEPT | — |
+| `web/favicon.ico` | KEPT | — |
+| `web/favicon.svg` | KEPT | — |
+| `web/head.html` | KEPT | — |
+| `web/manifest.webmanifest` | KEPT | — |
+| `web/maskable-512.png` | KEPT | — |
+| `web/social-card-1200x630.png` | KEPT | — |
+| `web/social-card.svg` | KEPT | — |

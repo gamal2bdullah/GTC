@@ -1,0 +1,99 @@
+{
+ "method": "uharfbuzz 0.57.0 + fontTools, shaping the shipped binaries",
+ "generated": "2026-07-14T00:00:00Z",
+ "faces": {
+  "IBMPlexSansArabic-400.ttf": {
+   "family": "IBM Plex Sans Arabic",
+   "copyright": "Copyright 2019 IBM Corp. All rights reserved.",
+   "licence": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: ht",
+   "weight": 400,
+   "unitsPerEm": 1000,
+   "cmap": 1032
+  },
+  "IBMPlexSansArabic-600.ttf": {
+   "family": "IBM Plex Sans Arabic SemiBold",
+   "copyright": "Copyright 2019 IBM Corp. All rights reserved.",
+   "licence": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: ht",
+   "weight": 600,
+   "unitsPerEm": 1000,
+   "cmap": 1032
+  },
+  "IBMPlexSansArabic-700.ttf": {
+   "family": "IBM Plex Sans Arabic",
+   "copyright": "Copyright 2019 IBM Corp. All rights reserved.",
+   "licence": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: ht",
+   "weight": 700,
+   "unitsPerEm": 1000,
+   "cmap": 1032
+  },
+  "Manrope-400.ttf": {
+   "family": "Manrope ExtraLight",
+   "copyright": "Copyright 2019 The Manrope Project Authors (https://github.com/googlefonts/manrope)",
+   "licence": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: ht",
+   "weight": 400,
+   "unitsPerEm": 2000,
+   "cmap": 678
+  },
+  "Manrope-500.ttf": {
+   "family": "Manrope ExtraLight",
+   "copyright": "Copyright 2019 The Manrope Project Authors (https://github.com/googlefonts/manrope)",
+   "licence": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: ht",
+   "weight": 500,
+   "unitsPerEm": 2000,
+   "cmap": 678
+  },
+  "Manrope-700.ttf": {
+   "family": "Manrope ExtraLight",
+   "copyright": "Copyright 2019 The Manrope Project Authors (https://github.com/googlefonts/manrope)",
+   "licence": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: ht",
+   "weight": 700,
+   "unitsPerEm": 2000,
+   "cmap": 678
+  }
+ },
+ "ligatures": [
+  {
+   "text": "لا",
+   "glyphs": [
+    "uniFEFB"
+   ],
+   "collapsed": true
+  }
+ ],
+ "arabic": {
+  "text": "حاسبة خزانات السوائل",
+  "glyphs": 20,
+  "clusters": 20,
+  "tracking": 0,
+  "run": [
+   "uniFEDE",
+   "uniFE8B",
+   "uni0627",
+   "uniFEEE",
+   "uniFEB4",
+   "uniFEDF",
+   "uni0627",
+   "space",
+   "uni062A",
+   "uniFE8E",
+   "uniFEE7",
+   "uni0627"
+  ],
+  "positional_forms": 14,
+  "forms_b_glyphs": 14
+ },
+ "latin": {
+  "text": "GAMALTANKCALC",
+  "advances": [
+   1424,
+   1341,
+   1710,
+   1341,
+   867,
+   1173
+  ],
+  "total": 17199
+ },
+ "ok": true,
+ "failures": []
+}

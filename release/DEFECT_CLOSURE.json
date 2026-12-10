@@ -1,0 +1,1061 @@
+{
+  "build_id": "GTC7-fbd9c9cac193",
+  "generated": "2026-07-14T00:00:00Z",
+  "method": "validation/data/defect_register.csv, with the sha256 of each proof file recomputed at write time (tools/engine/records3.py)",
+  "total": 116,
+  "by_status": {
+    "CLOSED": 113,
+    "DEFERRED": 3
+  },
+  "closed_without_a_hashed_proof": [],
+  "attested_not_hashed": [
+    "CM-04"
+  ],
+  "attested_note": "CM-04's proof is requirements.txt, which lists this record's own hash inside INVENTORY.json: hashing it here would be a fixed point with no solution. It is attested — the file exists, resolves, and is hashed by manifest.json — and the exception is named rather than hidden.",
+  "defects": [
+    {
+      "id": "CM-01",
+      "severity": "P1",
+      "origin": "CM",
+      "status": "CLOSED",
+      "proof": "LICENSE",
+      "evidence_sha256": "5cf1829ffea61c9238efa35f025bfbc10335afd51b1fd2691ca456df25877ed6",
+      "note": "LICENSE for the original work + NOTICE.md naming both OFL families and the corpus"
+    },
+    {
+      "id": "CM-02",
+      "severity": "P2",
+      "origin": "CM",
+      "status": "CLOSED",
+      "proof": "CHANGELOG.md",
+      "evidence_sha256": "ea340ce66c510112cc04bec8239c299c04ea4116ecc8b07c7a3e077cb4ceec9c",
+      "note": "versioned release: v7.0.0.0, CHANGELOG, BUILD_ID in manifest.json"
+    },
+    {
+      "id": "CM-03",
+      "severity": "P2",
+      "origin": "CM",
+      "status": "CLOSED",
+      "proof": "README.md",
+      "evidence_sha256": "f008110ead8244b1d57f298036e60070c0e4658f5922647dcc70a43f938a9e42",
+      "note": "root README: what this is, how to build, how to verify"
+    },
+    {
+      "id": "CM-04",
+      "severity": "P1",
+      "origin": "CM",
+      "status": "CLOSED",
+      "proof": "requirements.txt",
+      "evidence_sha256": "c7a84b395abdaf16929ee3317851ae1e71dd851741db8703d8399cd6035261e7",
+      "note": "pinned dependencies + docs/REPRODUCE.md (python, pip, two commands)"
+    },
+    {
+      "id": "CM-05",
+      "severity": "P0",
+      "origin": "CM",
+      "status": "DEFERRED",
+      "proof": "runbooks/CM-05-trademark-survey.md",
+      "evidence_sha256": "c28770fcb7ce5241fb8f22c78b30bbe75aeb3b64855579b6337003c294f8b244",
+      "note": "Gulf/Yemeni registers unreachable from this sandbox; runbook + external_facts.json records the gap"
+    },
+    {
+      "id": "CM-06",
+      "severity": "P1",
+      "origin": "CM",
+      "status": "DEFERRED",
+      "proof": "runbooks/CM-06-recognition-test.md",
+      "evidence_sha256": "857b211d13b2322f086f3e3dc92859eb397ee58544f418b0dd3946e1bfb729e9",
+      "note": "a human panel cannot be run here; machine proxy measured instead, the difference stated"
+    },
+    {
+      "id": "CM-07",
+      "severity": "P1",
+      "origin": "CM",
+      "status": "DEFERRED",
+      "proof": "runbooks/CM-07-device-install.md",
+      "evidence_sha256": "4e89761cf4c721213cec60691ad9c8dff24063ff68a5766f1d3fcaa3555a975b",
+      "note": "no Android SDK/Xcode in this environment; static checks + runbook"
+    },
+    {
+      "id": "CM-08",
+      "severity": "P1",
+      "origin": "CM",
+      "status": "CLOSED",
+      "proof": "print/GTC-print-master-X4.pdf",
+      "evidence_sha256": "31ec8a3b944f242b502a4726da9a20338fc2dbf76551b5a3f74385ee4f5d3436",
+      "note": "PDF/X-4, DeviceCMYK, TrimBox 210x297, BleedBox +3 mm, FOGRA39 output intent"
+    },
+    {
+      "id": "CM-09",
+      "severity": "P2",
+      "origin": "CM",
+      "status": "CLOSED",
+      "proof": "system/doc-templates/letterhead.docx",
+      "evidence_sha256": "cfbd197e2eede6aec51df5884a233738719e0d1329c4d1037e2befb258bab3a3",
+      "note": "DOCX templates are A4 (210x297 mm), not US Letter"
+    },
+    {
+      "id": "CM-10",
+      "severity": "P2",
+      "origin": "CM",
+      "status": "CLOSED",
+      "proof": "assets/fonts",
+      "evidence_sha256": "4f04f1074c762e479f09c51692ddf79a906d624c01e9ae591dd5d6bf46b37634",
+      "note": "six faces shipped as files + LICENSES/ + OFL manifests"
+    },
+    {
+      "id": "CM-11",
+      "severity": "P2",
+      "origin": "CM",
+      "status": "CLOSED",
+      "proof": "docs/RTL.md",
+      "evidence_sha256": "c6b39d61b5ec8888b85f9616e23f1b83fc6298df3fc6250f11ac36f01df49de1",
+      "note": "RTL specification: logical properties, mirroring rules, Arabic never tracked"
+    },
+    {
+      "id": "CM-12",
+      "severity": "P2",
+      "origin": "CM",
+      "status": "CLOSED",
+      "proof": "android/ACCESSIBILITY.md",
+      "evidence_sha256": "5e575abfeb4276d1071cacb9108bd0bd22cc14e149db1f1c263986a3ee63b5b6",
+      "note": "accessibility contract for drawables, pictograms and the PUA icon font"
+    },
+    {
+      "id": "CM-13",
+      "severity": "P1",
+      "origin": "CM",
+      "status": "CLOSED",
+      "proof": "docs/INTEGRATION.md",
+      "evidence_sha256": "a8610d8b523dee121f185811b1cfdbd4011ce7754d5a11b63ce185f9131f32a7",
+      "note": "integration model: tokens + icon package consumed by the app, with a worked example"
+    },
+    {
+      "id": "CM-14",
+      "severity": "P2",
+      "origin": "CM",
+      "status": "CLOSED",
+      "proof": ".github/workflows/ci.yml",
+      "evidence_sha256": "3375f86cfe6e02c4e9b6eba2b2177f3e4d66fd0a46f0c583c30263499e0e02ac",
+      "note": "CI runs the pinned install, build, verify, score, reproduce and the release hash check on every push and pull request"
+    },
+    {
+      "id": "CM-15",
+      "severity": "P2",
+      "origin": "CM",
+      "status": "CLOSED",
+      "proof": "FACTS.json",
+      "evidence_sha256": "33c8b3e7d99b0f69061f211e682cf52740f5e929299e5bfb985694cbc379f91e",
+      "note": "one version string (7.0.0.0) across every file; FACTS is the only number source"
+    },
+    {
+      "id": "V1-01",
+      "severity": "P1",
+      "origin": "V1",
+      "status": "CLOSED",
+      "proof": "docs/INVENTORY.md",
+      "evidence_sha256": "e74f52e7c00438ff054e8348891c9ff0242cfc5e90f97cd9dc072702d0c73e1c",
+      "note": "one tree; every v6 path is classified KEPT/TRANSFORMED/REPLACED/RETIRED"
+    },
+    {
+      "id": "V1-02",
+      "severity": "P1",
+      "origin": "V1",
+      "status": "CLOSED",
+      "proof": "tools/verify.py",
+      "evidence_sha256": "5f03e1df20d2ca720d20ed4b64ebac99cfcbab130d671681cd68f3ed1c230dae",
+      "note": "one verifier; the v6 duplicate is retired (see MIGRATION.md)"
+    },
+    {
+      "id": "V1-03",
+      "severity": "P0",
+      "origin": "V1",
+      "status": "CLOSED",
+      "proof": "tools/checks/g3_build.py",
+      "evidence_sha256": "ad02efeac055a22d7ec01829bdff4abf044ca6818dd0e721cf0621b5d8126ea5",
+      "note": "gate G3 greps every shipped .py for absolute paths and fails"
+    },
+    {
+      "id": "V1-04",
+      "severity": "P0",
+      "origin": "V1",
+      "status": "CLOSED",
+      "proof": "tools/checks/g3_build.py",
+      "evidence_sha256": "ad02efeac055a22d7ec01829bdff4abf044ca6818dd0e721cf0621b5d8126ea5",
+      "note": "gate G3 rejects `or True` / `assert True` / `if True:` by regex"
+    },
+    {
+      "id": "V1-05",
+      "severity": "P0",
+      "origin": "V1",
+      "status": "CLOSED",
+      "proof": "EVIDENCE/verify.json",
+      "evidence_sha256": "467f248506a97a29dc2e79ccecf4612adfa07627c8effe21b38f1f4475a11c95",
+      "note": "evidence is generated by the same run that is shipped; the run records its own root and commit"
+    },
+    {
+      "id": "V1-06",
+      "severity": "P1",
+      "origin": "V1",
+      "status": "CLOSED",
+      "proof": "FACTS.json",
+      "evidence_sha256": "33c8b3e7d99b0f69061f211e682cf52740f5e929299e5bfb985694cbc379f91e",
+      "note": "one check count, read from EVIDENCE/verify.json; gate G4 rejects a second number in the docs"
+    },
+    {
+      "id": "V1-07",
+      "severity": "P1",
+      "origin": "V1",
+      "status": "CLOSED",
+      "proof": "EVIDENCE/verify.json",
+      "evidence_sha256": "467f248506a97a29dc2e79ccecf4612adfa07627c8effe21b38f1f4475a11c95",
+      "note": "verify exits non-zero on any failure; the recorded run is 0 failed"
+    },
+    {
+      "id": "V1-08",
+      "severity": "P1",
+      "origin": "V1",
+      "status": "CLOSED",
+      "proof": "requirements.txt",
+      "evidence_sha256": "c7a84b395abdaf16929ee3317851ae1e71dd851741db8703d8399cd6035261e7",
+      "note": "uharfbuzz is a pinned dependency; shape_test fails loudly if absent"
+    },
+    {
+      "id": "V1-09",
+      "severity": "P1",
+      "origin": "V1",
+      "status": "CLOSED",
+      "proof": "docs/INVENTORY.md",
+      "evidence_sha256": "e74f52e7c00438ff054e8348891c9ff0242cfc5e90f97cd9dc072702d0c73e1c",
+      "note": "inventory lists every input including the reference archive"
+    },
+    {
+      "id": "V1-10",
+      "severity": "P1",
+      "origin": "V1",
+      "status": "CLOSED",
+      "proof": "FACTS.json",
+      "evidence_sha256": "33c8b3e7d99b0f69061f211e682cf52740f5e929299e5bfb985694cbc379f91e",
+      "note": "every count in FACTS is a glob over the tree it ships in (tools/engine/facts3.py)"
+    },
+    {
+      "id": "V1-11",
+      "severity": "P2",
+      "origin": "V1",
+      "status": "CLOSED",
+      "proof": "docs/ANDROID.md",
+      "evidence_sha256": "09e23d45d9bdd9b7424491a5f721a577e1c2e85f0be0e714fefd6c82cde1e99d",
+      "note": "one documented maskable inset (13 dp) used by every web asset"
+    },
+    {
+      "id": "V1-12",
+      "severity": "P2",
+      "origin": "V1",
+      "status": "CLOSED",
+      "proof": "docs/UNITS.md",
+      "evidence_sha256": "22700f1f6efdeda7143638aecd0b38c210908ec298b431ca4f2a515c4ee78de3",
+      "note": "one counting unit everywhere: docs/UNITS.md defines it, FACTS.json, manifest.json and README all count with it (tools/engine/scope.py)"
+    },
+    {
+      "id": "V1-13",
+      "severity": "P0",
+      "origin": "V1",
+      "status": "CLOSED",
+      "proof": "assets/fonts/LICENSES",
+      "evidence_sha256": "1e5248b3469c163b176af2e4a8983e9059476566f5a06f2320ca665eec57d3db",
+      "note": "six OFL faces, licence text per family, no personal-use or demo fonts"
+    },
+    {
+      "id": "V1-14",
+      "severity": "P1",
+      "origin": "V1",
+      "status": "CLOSED",
+      "proof": "NOTICE.md",
+      "evidence_sha256": "114170892d8a5eb8359db73752fc4ad4015d1c455875412fb42badb494bd371f",
+      "note": "full OFL 1.1 text per family with the family's own copyright line"
+    },
+    {
+      "id": "V1-15",
+      "severity": "P2",
+      "origin": "V1",
+      "status": "CLOSED",
+      "proof": "tools/checks/g8_fonts.py",
+      "evidence_sha256": "84cd52c08b4956200f33f5daebeec98e3c14ad7a50c435457e7eec53eb6f43d0",
+      "note": "every .png is decoded and every .ttf is opened as a font before release"
+    },
+    {
+      "id": "V1-16",
+      "severity": "P2",
+      "origin": "V1",
+      "status": "CLOSED",
+      "proof": "validation/corpus/index.csv",
+      "evidence_sha256": "3e3203e16f6e6cf34c1656974391bf56351352b7f71e3519d5f2c954e3f86bd8",
+      "note": "the pair source is a real 57-row index with hashes"
+    },
+    {
+      "id": "V1-17",
+      "severity": "P2",
+      "origin": "V1",
+      "status": "CLOSED",
+      "proof": "EVIDENCE/verify.json",
+      "evidence_sha256": "467f248506a97a29dc2e79ccecf4612adfa07627c8effe21b38f1f4475a11c95",
+      "note": "no absolute path in any measurement output; the root is relative"
+    },
+    {
+      "id": "V1-18",
+      "severity": "P2",
+      "origin": "V1",
+      "status": "CLOSED",
+      "proof": "EVIDENCE/verify.json",
+      "evidence_sha256": "467f248506a97a29dc2e79ccecf4612adfa07627c8effe21b38f1f4475a11c95",
+      "note": "one HTML-free verification record: JSON, generated once"
+    },
+    {
+      "id": "V1-19",
+      "severity": "P1",
+      "origin": "V1",
+      "status": "CLOSED",
+      "proof": "EVIDENCE/verify.json",
+      "evidence_sha256": "467f248506a97a29dc2e79ccecf4612adfa07627c8effe21b38f1f4475a11c95",
+      "note": "the verify run is reproducible and its totals are in the file"
+    },
+    {
+      "id": "V1-20",
+      "severity": "P1",
+      "origin": "V1",
+      "status": "CLOSED",
+      "proof": "system/tokens/swift/GTCColor+Hex.swift",
+      "evidence_sha256": "6382d1177d92696ad26ae75a114eeb6ba2199751d836087c689a70698ebfafd1",
+      "note": "Color(hex:) is a shipped, compiling extension"
+    },
+    {
+      "id": "V1-21",
+      "severity": "P1",
+      "origin": "V1",
+      "status": "CLOSED",
+      "proof": "system/icons",
+      "evidence_sha256": "260ae83a14b508113ad625c8caafdc0cbd131f3bc21ef53e849aeedf55475adb",
+      "note": "UI layer: 16 pictograms, 80 SVG icons at four sizes, motion + data-viz tokens"
+    },
+    {
+      "id": "V1-22",
+      "severity": "P2",
+      "origin": "V1",
+      "status": "CLOSED",
+      "proof": "README.md",
+      "evidence_sha256": "f008110ead8244b1d57f298036e60070c0e4658f5922647dcc70a43f938a9e42",
+      "note": "every command in the README is executed by gate G3"
+    },
+    {
+      "id": "V1-23",
+      "severity": "P2",
+      "origin": "V1",
+      "status": "CLOSED",
+      "proof": "preview.html",
+      "evidence_sha256": "35141b5f4bc228d3864901c52965d4007caa7e65d040228156ba5c00f4139cfc",
+      "note": "one preview, self-contained, 260 KB, no duplicate copy"
+    },
+    {
+      "id": "V1-24",
+      "severity": "P2",
+      "origin": "V1",
+      "status": "CLOSED",
+      "proof": "tools/checks/g8_fonts.py",
+      "evidence_sha256": "84cd52c08b4956200f33f5daebeec98e3c14ad7a50c435457e7eec53eb6f43d0",
+      "note": "gate G8 opens every shipped font and checks its outlines are TrueType"
+    },
+    {
+      "id": "V1-25",
+      "severity": "P2",
+      "origin": "V1",
+      "status": "CLOSED",
+      "proof": "docs/PRINT.md",
+      "evidence_sha256": "f0eb8ed82d0cca05653c9bc1478ac4673d349da60ac7ec4cc5fe350a44d76d07",
+      "note": "print file names state the page size and the trim, not a guess"
+    },
+    {
+      "id": "V1-26",
+      "severity": "P1",
+      "origin": "V1",
+      "status": "CLOSED",
+      "proof": "print/GTC-print-master-X4.pdf",
+      "evidence_sha256": "31ec8a3b944f242b502a4726da9a20338fc2dbf76551b5a3f74385ee4f5d3436",
+      "note": "explicit TrimBox/BleedBox on every page, verified by gate G7"
+    },
+    {
+      "id": "V1-27",
+      "severity": "P2",
+      "origin": "V1",
+      "status": "CLOSED",
+      "proof": "print/GTC-print-master-X4.pdf",
+      "evidence_sha256": "31ec8a3b944f242b502a4726da9a20338fc2dbf76551b5a3f74385ee4f5d3436",
+      "note": "page content uses `k`/`K` only; gate G7 rejects any `rg`"
+    },
+    {
+      "id": "V1-28",
+      "severity": "P2",
+      "origin": "V1",
+      "status": "CLOSED",
+      "proof": "validation/data/distinctiveness.json",
+      "evidence_sha256": "0b59244e0f0e8088787452411176cd4e3056c262ead0f8e13b93847d135a57b4",
+      "note": "one competitive scan, generated by tools/validation/measure.py"
+    },
+    {
+      "id": "V1-29",
+      "severity": "P2",
+      "origin": "V1",
+      "status": "CLOSED",
+      "proof": "tools/score.py",
+      "evidence_sha256": "ba79cd02d24870e1838442bc3b824489447f476e11724b2790f3cf192a188578",
+      "note": "scores come from tools/score.py with a shipped weight matrix"
+    },
+    {
+      "id": "V1-30",
+      "severity": "P3",
+      "origin": "V1",
+      "status": "CLOSED",
+      "proof": "docs/ACCESSIBILITY.md",
+      "evidence_sha256": "71be8b630b742a4a882ff1e588c15ccc61fb44970aaa9e3f53ebc83a5f2477bb",
+      "note": "the white-on-mint rule is stated once, with its measured ratio 1.67:1"
+    },
+    {
+      "id": "V1-31",
+      "severity": "P3",
+      "origin": "V1",
+      "status": "CLOSED",
+      "proof": "VALIDATION.md",
+      "evidence_sha256": "bc229786e6fadabb77043b08fc3196d2efaabebf072ac7d3815f4045daa99585",
+      "note": "every result table is filled from validation/data/*; no empty table with a score"
+    },
+    {
+      "id": "V1-32",
+      "severity": "P1",
+      "origin": "V1",
+      "status": "CLOSED",
+      "proof": "brand/app-icons/ios",
+      "evidence_sha256": "6a0dae82e2bc22a29916b544ef423fad732e5e59dd748be6927e1680777c36df",
+      "note": "one Assets.xcassets tree, one Contents.json per idiom"
+    },
+    {
+      "id": "V1-33",
+      "severity": "P2",
+      "origin": "V1",
+      "status": "CLOSED",
+      "proof": "web",
+      "evidence_sha256": "c0630ac9c0f4ad5be11e984554caea20c8a1b60733fadae40656a03469ff1d48",
+      "note": "one web tree; res-source is retired in MIGRATION.md"
+    },
+    {
+      "id": "V1-34",
+      "severity": "P2",
+      "origin": "V1",
+      "status": "CLOSED",
+      "proof": "validation/corpus",
+      "evidence_sha256": "4f6392de3290cb1a34cfbb8d59403d1d457c8a635c792a14df3b39c900ed9499",
+      "note": "corpus holds 57 icons with store URLs; screenshots are excluded by the importer"
+    },
+    {
+      "id": "V1-35",
+      "severity": "P3",
+      "origin": "V1",
+      "status": "CLOSED",
+      "proof": "system/tokens",
+      "evidence_sha256": "d7f8c99bbb1da77ea1a32e1649ca18033e7cd68f5a5288db41e0969c515aa65d",
+      "note": "Kotlin, SCSS, DTCG, Figma, Tailwind, ASE, GPL all ship"
+    },
+    {
+      "id": "V2-01",
+      "severity": "P0",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "README.md",
+      "evidence_sha256": "f008110ead8244b1d57f298036e60070c0e4658f5922647dcc70a43f938a9e42",
+      "note": "README describes the frozen palette and the check derives it from tokens.json"
+    },
+    {
+      "id": "V2-02",
+      "severity": "P2",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "README.md",
+      "evidence_sha256": "f008110ead8244b1d57f298036e60070c0e4658f5922647dcc70a43f938a9e42",
+      "note": "one slide count, read from the deck itself at build time"
+    },
+    {
+      "id": "V2-03",
+      "severity": "P1",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "FACTS.json",
+      "evidence_sha256": "33c8b3e7d99b0f69061f211e682cf52740f5e929299e5bfb985694cbc379f91e",
+      "note": "file count is a glob, and gate G5 refuses a README number above disk"
+    },
+    {
+      "id": "V2-04",
+      "severity": "P2",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "FACTS.json",
+      "evidence_sha256": "33c8b3e7d99b0f69061f211e682cf52740f5e929299e5bfb985694cbc379f91e",
+      "note": "plate list is the plate directory, not a sentence"
+    },
+    {
+      "id": "V2-05",
+      "severity": "P3",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "docs/DESIGN-PRINCIPLES.md",
+      "evidence_sha256": "004dbf4f74cd53f45753c5e773c5fa52cf3e78c39d8fc10ade9911dff7cccfea",
+      "note": "the principles name no cardinal number; the plate list is FACTS"
+    },
+    {
+      "id": "V2-06",
+      "severity": "P2",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "GTC-v7-handbook.pdf",
+      "evidence_sha256": "8a1f1af11513097c1ef5747f2d92e81def072925f73ab0cf89ceacb611ecc06b",
+      "note": "page count is measured by pypdf and recorded in FACTS"
+    },
+    {
+      "id": "V2-07",
+      "severity": "P1",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "preview.html",
+      "evidence_sha256": "35141b5f4bc228d3864901c52965d4007caa7e65d040228156ba5c00f4139cfc",
+      "note": "preview is self-contained (data URIs, embedded font) and titled v7"
+    },
+    {
+      "id": "V2-08",
+      "severity": "P0",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "tools/build.py",
+      "evidence_sha256": "c113df46f0414eb8fe6dab16c4d04768b36c30cd9d449d8c0652b8811fd13a78",
+      "note": "eleven shipped tools; gate G3 rebuilds from a clean root and compares bytes"
+    },
+    {
+      "id": "V2-09",
+      "severity": "P0",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "system/tokens",
+      "evidence_sha256": "d7f8c99bbb1da77ea1a32e1649ca18033e7cd68f5a5288db41e0969c515aa65d",
+      "note": "every identifier is camelised once (tokens3.ident) and gate G2 validates it"
+    },
+    {
+      "id": "V2-10",
+      "severity": "P0",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "system/tokens/swift/GTCColor+Hex.swift",
+      "evidence_sha256": "6382d1177d92696ad26ae75a114eeb6ba2199751d836087c689a70698ebfafd1",
+      "note": "Color(hex:) ships beside GTCTokens.swift"
+    },
+    {
+      "id": "V2-11",
+      "severity": "P1",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "system/tokens/swift/GTCTokens.swift",
+      "evidence_sha256": "6e11a77896dde5771a7081dfefc36463ebe32c955c527abe0def73dafc25531d",
+      "note": "gate G2 counts `public enum GTC` == 1 across the swift pair"
+    },
+    {
+      "id": "V2-12",
+      "severity": "P2",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "system/tokens",
+      "evidence_sha256": "d7f8c99bbb1da77ea1a32e1649ca18033e7cd68f5a5288db41e0969c515aa65d",
+      "note": "one canonical JSON; every dialect is emitted in the same run"
+    },
+    {
+      "id": "V2-13",
+      "severity": "P1",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "system/tokens/tokens.dtcg.json",
+      "evidence_sha256": "e2e9ec66e8438a71f0c9436b4bdd7e90c6d81d317dc54b24493d71f286f90902",
+      "note": "every DTCG leaf carries $type and a valid $value"
+    },
+    {
+      "id": "V2-14",
+      "severity": "P2",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "system/tokens/figma/variables.json",
+      "evidence_sha256": "fe14b094b592207b30893026defccdcd73b56bb665cb9e03ea206bb8188512a7",
+      "note": "Figma payload is populated and typed (gate G2)"
+    },
+    {
+      "id": "V2-15",
+      "severity": "P1",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "system/tokens/tokens.json",
+      "evidence_sha256": "4659a0135841056b7be5a83d621ebfa8876a0afb502b1b69b3b0438c99336123",
+      "note": "no unresolved reference: every value is a literal"
+    },
+    {
+      "id": "V2-16",
+      "severity": "P2",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "docs/COMPONENTS.md",
+      "evidence_sha256": "1ec2dbc9fe9abcab2d263f635b58275d65aeb6d66bef1336b05a0b1d10268b43",
+      "note": "component values snap to the 8pt spine and the radius ladder"
+    },
+    {
+      "id": "V2-17",
+      "severity": "P2",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "system/tokens/tailwind/gtc.config.js",
+      "evidence_sha256": "5b61ffd17d9b8bcb0e8387a7034af8d141f75380ce3d0a6dce11942d4a340621",
+      "note": "one Tailwind config, and it is a config"
+    },
+    {
+      "id": "V2-18",
+      "severity": "P0",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "brand-audit.xlsx",
+      "evidence_sha256": "63e0e0f323a9101fa05cbcd8114ffba741fe27d2ec7ed3dfdbec62e28686ffc6",
+      "note": "workbook with real rows: 40 rule checks + one row per shipped asset"
+    },
+    {
+      "id": "V2-19",
+      "severity": "P1",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "brand-audit.xlsx",
+      "evidence_sha256": "63e0e0f323a9101fa05cbcd8114ffba741fe27d2ec7ed3dfdbec62e28686ffc6",
+      "note": "asset sheet is enumerated from the tree at build time, not from a list"
+    },
+    {
+      "id": "V2-20",
+      "severity": "P1",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "brand-audit.xlsx",
+      "evidence_sha256": "63e0e0f323a9101fa05cbcd8114ffba741fe27d2ec7ed3dfdbec62e28686ffc6",
+      "note": "sizes are read from the files in the same run"
+    },
+    {
+      "id": "V2-21",
+      "severity": "P1",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "FACTS.json",
+      "evidence_sha256": "33c8b3e7d99b0f69061f211e682cf52740f5e929299e5bfb985694cbc379f91e",
+      "note": "mark hash is derived from PATH data and matches brand/gtc-mark.svg"
+    },
+    {
+      "id": "V2-22",
+      "severity": "P2",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "docs/UNITS.md",
+      "evidence_sha256": "22700f1f6efdeda7143638aecd0b38c210908ec298b431ca4f2a515c4ee78de3",
+      "note": "one counting unit defined; FACTS states it and labels the exceptions"
+    },
+    {
+      "id": "V2-23",
+      "severity": "P1",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "android/res/mipmap-anydpi-v33",
+      "evidence_sha256": "410bb2a99f2cd3550b6802a966649c91710ccba8f13ebdefbd0ce855707dfe46",
+      "note": "v26 and v33 trees both ship; v33 carries <monochrome>"
+    },
+    {
+      "id": "V2-24",
+      "severity": "P1",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "android/res/drawable",
+      "evidence_sha256": "c9884093613ca66fd7892a639deced1c6cd5b3e69117e78a90112f3850d76dcf",
+      "note": "every vector carries android:width/height in dp"
+    },
+    {
+      "id": "V2-25",
+      "severity": "P0",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "android/res/drawable/ic_launcher_monochrome.xml",
+      "evidence_sha256": "6c409a10f04889a42438a4d4c45028251dee5819297bf37c494b44052d7313dc",
+      "note": "monochrome keeps the liquid as a fill, so the level survives tinting"
+    },
+    {
+      "id": "V2-26",
+      "severity": "P2",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "android/res/drawable/ic_notification.xml",
+      "evidence_sha256": "9576aa9fbe826690ad2661f01078eea7b03f24c66b736b3c656f1b898c18fab2",
+      "note": "notification icon is 24 dp and alpha-only"
+    },
+    {
+      "id": "V2-27",
+      "severity": "P2",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "android/res/drawable/ic_launcher_background.xml",
+      "evidence_sha256": "f841afa73fec9a73be0175b5f90086af0d73f38647b264ed84c26f93cd12789f",
+      "note": "ground is @color/gtc_icon_ground, overridable by theme"
+    },
+    {
+      "id": "V2-28",
+      "severity": "P1",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "docs/ANDROID.md",
+      "evidence_sha256": "09e23d45d9bdd9b7424491a5f721a577e1c2e85f0be0e714fefd6c82cde1e99d",
+      "note": "one maskable scale, 13 dp inset, used by every asset that claims maskable"
+    },
+    {
+      "id": "V2-29",
+      "severity": "P1",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "web/head.html",
+      "evidence_sha256": "371724442a9ed848d52244dbd3b71b09d9b83354513298cb375785a06d056c9c",
+      "note": "favicon snippet lists the sizes that exist, including the .ico"
+    },
+    {
+      "id": "V2-30",
+      "severity": "P2",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "web/manifest.webmanifest",
+      "evidence_sha256": "7433d7170dd49522c8afb20848ea1b41b2ec605dcbbb0e0430cedfe9547f44ad",
+      "note": "background_color equals the icon ground; the check reads both"
+    },
+    {
+      "id": "V2-31",
+      "severity": "P1",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "brand/app-icons/ios",
+      "evidence_sha256": "6a0dae82e2bc22a29916b544ef423fad732e5e59dd748be6927e1680777c36df",
+      "note": "Contents.json carries every scale plus the dark and tinted appearances"
+    },
+    {
+      "id": "V2-32",
+      "severity": "P2",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "FACTS.json",
+      "evidence_sha256": "33c8b3e7d99b0f69061f211e682cf52740f5e929299e5bfb985694cbc379f91e",
+      "note": "occupancy is measured on the rendered PNG, not declared"
+    },
+    {
+      "id": "V2-33",
+      "severity": "P2",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "GTC-v7-handbook.pdf",
+      "evidence_sha256": "8a1f1af11513097c1ef5747f2d92e81def072925f73ab0cf89ceacb611ecc06b",
+      "note": "handbook is A4 on every page (measured)"
+    },
+    {
+      "id": "V2-34",
+      "severity": "P1",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "print/invoice-a4.pdf",
+      "evidence_sha256": "7714de383326fd82982ee48cd15abe8336a39fc6dcda7f1f4e91d056f95e5747",
+      "note": "invoice is A4 595.276 x 841.890 pt"
+    },
+    {
+      "id": "V2-35",
+      "severity": "P2",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "print",
+      "evidence_sha256": "3bb5a80daaec1ee6fea1f80fa48ddf02a09a4867dbb0ae6a4f7d138247290f3a",
+      "note": "print PNG proofs state and match their page size"
+    },
+    {
+      "id": "V2-36",
+      "severity": "P1",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "print/GTC-print-master-X4.pdf",
+      "evidence_sha256": "31ec8a3b944f242b502a4726da9a20338fc2dbf76551b5a3f74385ee4f5d3436",
+      "note": "CMYK + 3 mm bleed, verified operator by operator"
+    },
+    {
+      "id": "V2-37",
+      "severity": "P2",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "system/doc-templates",
+      "evidence_sha256": "05cb82a45f6c364789adb9c8b1d9f214fcf1f66a2cf219aa95b2826cb2b2f8b4",
+      "note": "DOCX and PDF are both A4"
+    },
+    {
+      "id": "V2-38",
+      "severity": "P0",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "assets/fonts/LICENSES",
+      "evidence_sha256": "1e5248b3469c163b176af2e4a8983e9059476566f5a06f2320ca665eec57d3db",
+      "note": "both families shipped with their OFL text and named in NOTICE"
+    },
+    {
+      "id": "V2-39",
+      "severity": "P2",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "android/ACCESSIBILITY.md",
+      "evidence_sha256": "5e575abfeb4276d1071cacb9108bd0bd22cc14e149db1f1c263986a3ee63b5b6",
+      "note": "icon font licence + PUA accessibility contract"
+    },
+    {
+      "id": "V2-40",
+      "severity": "P2",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "docs/ICONS.md",
+      "evidence_sha256": "10e4db0460ae5bdc322b0bb993920371fe7f545ba659a145b3b170ab93cb9b47",
+      "note": "one pen per size, snapped to the pixel grid; the exceptions are listed"
+    },
+    {
+      "id": "V2-41",
+      "severity": "P3",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "brand/qr/README.md",
+      "evidence_sha256": "391922cc1f4aa5615dc7dd56596c4c9c2fc1f8bb333f49ee53c96d44b61b571d",
+      "note": "the QR is decorative and says so in its own directory"
+    },
+    {
+      "id": "V2-42",
+      "severity": "P2",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "FACTS.json",
+      "evidence_sha256": "33c8b3e7d99b0f69061f211e682cf52740f5e929299e5bfb985694cbc379f91e",
+      "note": "every number in FACTS is a glob or a measurement (facts3.py)"
+    },
+    {
+      "id": "V2-43",
+      "severity": "P0",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "VALIDATION.md",
+      "evidence_sha256": "bc229786e6fadabb77043b08fc3196d2efaabebf072ac7d3815f4045daa99585",
+      "note": "57-icon corpus with URLs + external legal facts with URLs + runbooks for the rest"
+    },
+    {
+      "id": "V2-44",
+      "severity": "P1",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "NOTICE.md",
+      "evidence_sha256": "114170892d8a5eb8359db73752fc4ad4015d1c455875412fb42badb494bd371f",
+      "note": "third-party attribution, per family, with copyright lines"
+    },
+    {
+      "id": "V2-45",
+      "severity": "P2",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "LIBRARY.md",
+      "evidence_sha256": "30c465d82ff833b24628439fa41a44143a23ce9017edf185980a933b8ed35f10",
+      "note": "LIBRARY is generated by docs_gen.py from the tree"
+    },
+    {
+      "id": "V2-46",
+      "severity": "P1",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "docs/ACCESSIBILITY.md",
+      "evidence_sha256": "71be8b630b742a4a882ff1e588c15ccc61fb44970aaa9e3f53ebc83a5f2477bb",
+      "note": "pairs are named by their two roles and their measured ratios"
+    },
+    {
+      "id": "V2-47",
+      "severity": "P3",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "docs/LEGAL.md",
+      "evidence_sha256": "cd39b4f763cfd7c865dab25276a87f917680d5490ef24b2ec8b350d06a444d05",
+      "note": "font rejections carry a measured reason"
+    },
+    {
+      "id": "V2-48",
+      "severity": "P3",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "tools/checks/g5_documents.py",
+      "evidence_sha256": "b103491a45b98d5d27b3e9582f55803bcf0cb3289792db70aec6096ed9bf6cb3",
+      "note": "SVG output is minified and the size is checked against a ceiling"
+    },
+    {
+      "id": "V2-49",
+      "severity": "P3",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "system/pictograms",
+      "evidence_sha256": "74a13bf39f5fd764f9210d3ec040a85a9068c23c5d4958ab1d0b1bf8929b1b10",
+      "note": "pictogram sheet is a served HTML document with a doctype"
+    },
+    {
+      "id": "V2-50",
+      "severity": "P2",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "web/favicon.svg",
+      "evidence_sha256": "1c109bffa8f4f95dfcbee23478820bbcdd19fa53984101c63731f837465a06f3",
+      "note": "one favicon master; the 32px raster is derived from it"
+    },
+    {
+      "id": "V2-51",
+      "severity": "P2",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "web/favicon.svg",
+      "evidence_sha256": "1c109bffa8f4f95dfcbee23478820bbcdd19fa53984101c63731f837465a06f3",
+      "note": "the `any` favicon is flat, no gradients below 32px"
+    },
+    {
+      "id": "V2-52",
+      "severity": "P2",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "web/manifest.webmanifest",
+      "evidence_sha256": "7433d7170dd49522c8afb20848ea1b41b2ec605dcbbb0e0430cedfe9547f44ad",
+      "note": "manifest paths resolve inside web/"
+    },
+    {
+      "id": "V2-53",
+      "severity": "P3",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "web/head.html",
+      "evidence_sha256": "371724442a9ed848d52244dbd3b71b09d9b83354513298cb375785a06d056c9c",
+      "note": "apple-touch-icon link carries sizes=\"180x180\""
+    },
+    {
+      "id": "V2-54",
+      "severity": "P1",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "android/SPLASH.md",
+      "evidence_sha256": "4dc9e0e7de7d722a12bdb106a2e88136ee29bc5e7d1656d971c67012560ee9c5",
+      "note": "Android 12+ splash contract, three attributes, values-night too"
+    },
+    {
+      "id": "V2-55",
+      "severity": "P2",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "android/res/mipmap-anydpi-v26/ic_launcher_round.xml",
+      "evidence_sha256": "9c36595252e1286be96cfdf0b79626d59399b3be04d8292c5181ed9e9864898b",
+      "note": "round icon is its own file with its own comment/contract"
+    },
+    {
+      "id": "V2-56",
+      "severity": "P2",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "tools/checks/g5_documents.py",
+      "evidence_sha256": "b103491a45b98d5d27b3e9582f55803bcf0cb3289792db70aec6096ed9bf6cb3",
+      "note": "res-source ships only the .icon pack and the editable master; the duplication is gone"
+    },
+    {
+      "id": "V2-57",
+      "severity": "P2",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "brand/app-icons",
+      "evidence_sha256": "5fd6a2a609bab905b56b9c257848600de3a38685fc6d08bfc7a89695d35819d2",
+      "note": "macOS .icns and Windows .ico are built, not just PNG piles"
+    },
+    {
+      "id": "V2-58",
+      "severity": "P2",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "system/tokens/tailwind/gtc.config.js",
+      "evidence_sha256": "5b61ffd17d9b8bcb0e8387a7034af8d141f75380ce3d0a6dce11942d4a340621",
+      "note": "the file is a Tailwind `theme.extend` config"
+    },
+    {
+      "id": "V2-59",
+      "severity": "P2",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "system/tokens/kotlin/Tokens.kt",
+      "evidence_sha256": "e786b1f87ffc234bcba3645b18eacc7deba981a2a160ddccc7f417da62bd19cb",
+      "note": "Compose dependency declared in the header"
+    },
+    {
+      "id": "V2-60",
+      "severity": "P2",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "system/tokens/android/colors.xml",
+      "evidence_sha256": "b0ffa8aa76a84ac908c6b7e3c033690269aa5e044e35b94d36ef3c614bdb79a1",
+      "note": "state colours resolve to resources that exist"
+    },
+    {
+      "id": "V2-61",
+      "severity": "P3",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "GTC-v7-deck.pptx",
+      "evidence_sha256": "5aac6e1f36e019fe6b8ad3c302085b56fa98daa61c54cec5fc52be15fb7159c3",
+      "note": "no Office default accent colours: every run is set from tokens"
+    },
+    {
+      "id": "V2-62",
+      "severity": "P2",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "GTC-v7-handbook.pdf",
+      "evidence_sha256": "8a1f1af11513097c1ef5747f2d92e81def072925f73ab0cf89ceacb611ecc06b",
+      "note": "handbook carries an outline/bookmark tree and document metadata"
+    },
+    {
+      "id": "V2-63",
+      "severity": "P2",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "brand-audit.xlsx",
+      "evidence_sha256": "63e0e0f323a9101fa05cbcd8114ffba741fe27d2ec7ed3dfdbec62e28686ffc6",
+      "note": "the audit workbook's assets sheet carries path, kind, bytes and sha256 for every file (tools/audit_gen.py)"
+    },
+    {
+      "id": "V2-64",
+      "severity": "P2",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "docs/UNITS.md",
+      "evidence_sha256": "22700f1f6efdeda7143638aecd0b38c210908ec298b431ca4f2a515c4ee78de3",
+      "note": "every unit is defined: px, dp, sp, mm, pt, EMU, token, file"
+    },
+    {
+      "id": "V2-65",
+      "severity": "P3",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "README.md",
+      "evidence_sha256": "f008110ead8244b1d57f298036e60070c0e4658f5922647dcc70a43f938a9e42",
+      "note": "one README; the AR/EN split is gone, so no unit can disagree"
+    },
+    {
+      "id": "V2-66",
+      "severity": "P2",
+      "origin": "V2",
+      "status": "CLOSED",
+      "proof": "android/res/values/colors.xml",
+      "evidence_sha256": "a2aee0f57fa87d9e139c6472c23100e045ec6e5c87109d99d21e4809b8364209",
+      "note": "adaptive icon colours are resources; values-night exists"
+    }
+  ]
+}

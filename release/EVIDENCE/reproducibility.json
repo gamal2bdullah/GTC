@@ -1,0 +1,22 @@
+{
+ "method": "tools/reproduce.py rebuilds the tree from source and compares the certified manifest with the rebuilt one: id, per-file sha256, and the file list",
+ "generated": "2026-07-14T00:00:00Z",
+ "build_id_first": "GTC7-fbd9c9cac193",
+ "build_id_second": "GTC7-fbd9c9cac193",
+ "identical": true,
+ "files_compared": 561,
+ "files_changed": 0,
+ "id_scope_size": 499,
+ "downstream_changed": [
+  "BUILD_INFO.json",
+  "DEFECT_CLOSURE.json",
+  "INVENTORY.json",
+  "MIGRATION.md",
+  "brand-audit.xlsx",
+  "docs/MIGRATION.md",
+  "system/reports/asset-index.xlsx"
+ ],
+ "changed": [],
+ "added": [],
+ "removed": []
+}

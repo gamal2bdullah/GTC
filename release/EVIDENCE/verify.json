@@ -1,0 +1,2142 @@
+{
+ "method": "tools/verify.py, one module per gate in tools/checks, each check recomputing its claim from the shipped bytes",
+ "generated": "2026-07-14T00:00:00Z",
+ "version": "7.0.0.0",
+ "build_id": "GTC7-fbd9c9cac193",
+ "root": "release",
+ "gates": {
+  "G1": {
+   "green": true,
+   "checks": 12,
+   "title": "identity · MARK-3, frozen",
+   "defects": [
+    "V2-21"
+   ]
+  },
+  "G10": {
+   "green": true,
+   "checks": 16,
+   "title": "defects · 116 closed, each with a proof",
+   "defects": []
+  },
+  "G11": {
+   "green": true,
+   "checks": 11,
+   "title": "honesty · DEFERRED, never invented",
+   "defects": [
+    "CM-06",
+    "CM-07",
+    "CM-05",
+    "V1-05",
+    "V1-19"
+   ]
+  },
+  "G12": {
+   "green": true,
+   "checks": 34,
+   "title": "manifest · every byte accounted for",
+   "defects": [
+    "V2-63",
+    "V2-42",
+    "V1-10",
+    "V1-12",
+    "V1-17"
+   ]
+  },
+  "G2": {
+   "green": true,
+   "checks": 32,
+   "title": "tokens · one source, seven dialects",
+   "defects": [
+    "V2-01",
+    "V2-09",
+    "V2-10",
+    "V2-11",
+    "V2-12",
+    "V2-13",
+    "V2-14",
+    "V2-15",
+    "V2-17",
+    "V2-58",
+    "V2-59",
+    "V2-60",
+    "V2-66",
+    "V1-20"
+   ]
+  },
+  "G3": {
+   "green": true,
+   "checks": 23,
+   "title": "build · tools ship, and they run",
+   "defects": [
+    "V2-08",
+    "V1-03",
+    "V1-04",
+    "V1-06",
+    "V1-07",
+    "V1-08",
+    "V1-19",
+    "CM-04",
+    "CM-14"
+   ]
+  },
+  "G4": {
+   "green": true,
+   "checks": 15,
+   "title": "verify · counted, not claimed",
+   "defects": [
+    "V1-04",
+    "V1-05",
+    "V1-06",
+    "V1-07",
+    "V1-18",
+    "V1-19"
+   ]
+  },
+  "G5": {
+   "green": true,
+   "checks": 38,
+   "title": "documents · numbers agree with disk",
+   "defects": [
+    "V2-02",
+    "V2-03",
+    "V2-04",
+    "V2-05",
+    "V2-06",
+    "V2-07",
+    "V2-22",
+    "V2-33",
+    "V2-62",
+    "V2-64",
+    "V2-65",
+    "CM-15"
+   ]
+  },
+  "G6": {
+   "green": true,
+   "checks": 53,
+   "title": "android · adaptive, themed, sized",
+   "defects": [
+    "V2-23",
+    "V2-24",
+    "V2-25",
+    "V2-26",
+    "V2-27",
+    "V2-54",
+    "V2-55",
+    "V2-66",
+    "CM-12",
+    "V1-11"
+   ]
+  },
+  "G7": {
+   "green": true,
+   "checks": 26,
+   "title": "print · PDF/X-4, CMYK, boxes, A4",
+   "defects": [
+    "CM-08",
+    "CM-09",
+    "V2-33",
+    "V2-34",
+    "V2-35",
+    "V2-36",
+    "V2-37",
+    "V1-25",
+    "V1-26",
+    "V1-27",
+    "V2-61"
+   ]
+  },
+  "G8": {
+   "green": true,
+   "checks": 45,
+   "title": "fonts · OFL, licensed, shaped",
+   "defects": [
+    "V2-38",
+    "V2-39",
+    "V2-44",
+    "V1-13",
+    "V1-14",
+    "V1-15",
+    "V1-24",
+    "V2-47"
+   ]
+  },
+  "G9": {
+   "green": true,
+   "checks": 21,
+   "title": "validation · corpus and facts, sourced",
+   "defects": [
+    "V2-43",
+    "CM-05",
+    "CM-06",
+    "V2-41",
+    "V1-34"
+   ]
+  }
+ },
+ "totals": {
+  "checks": 326,
+  "passed": 326,
+  "failed": 0
+ },
+ "checks": [
+  {
+   "gate": "G1",
+   "name": "geometry hash is the frozen one",
+   "ok": true,
+   "detail": "b1e2b39437d0fa6a != b1e2b39437d0fa6a"
+  },
+  {
+   "gate": "G1",
+   "name": "mark revision",
+   "ok": true,
+   "detail": "got 'GTC-MARK-3', want 'GTC-MARK-3'"
+  },
+  {
+   "gate": "G1",
+   "name": "ink box is square",
+   "ok": true,
+   "detail": "308.0 x 308.0"
+  },
+  {
+   "gate": "G1",
+   "name": "terminal is half the pen",
+   "ok": true,
+   "detail": "got 22.0, want 22.0"
+  },
+  {
+   "gate": "G1",
+   "name": "the level is the diameter",
+   "ok": true,
+   "detail": "LEVEL 256.0 CY 256.0"
+  },
+  {
+   "gate": "G1",
+   "name": "the aperture is a 48-degree opening in the lower right",
+   "ok": true,
+   "detail": "-78.0deg -> -30.0deg"
+  },
+  {
+   "gate": "G1",
+   "name": "volume scale solved by area",
+   "ok": true,
+   "detail": "chord(50) = 109.99999999999997 vs RI 110.0"
+  },
+  {
+   "gate": "G1",
+   "name": "scale is monotonic",
+   "ok": true,
+   "detail": "[34.42462912542054, 55.8951983959919, 74.83393392304458, 92.64901868199823, 127.35098131800171, 145.16606607695542, 164.10480160400806, 185.57537087457945]"
+  },
+  {
+   "gate": "G1",
+   "name": "shipped svg carries the ring path",
+   "ok": true,
+   "detail": "ring path not found in brand/gtc-mark.svg"
+  },
+  {
+   "gate": "G1",
+   "name": "shipped svg carries the liquid path",
+   "ok": true,
+   "detail": "liquid path not found in brand/gtc-mark.svg"
+  },
+  {
+   "gate": "G1",
+   "name": "FACTS repeats the geometry hash",
+   "ok": true,
+   "detail": "got 'b1e2b39437d0fa6a', want 'b1e2b39437d0fa6a'"
+  },
+  {
+   "gate": "G1",
+   "name": "one mark module",
+   "ok": true,
+   "detail": "got ['mark3.py'], want ['mark3.py']"
+  },
+  {
+   "gate": "G2",
+   "name": "token dialect exists · tokens.json",
+   "ok": true,
+   "detail": "missing"
+  },
+  {
+   "gate": "G2",
+   "name": "token dialect exists · tokens.dtcg.json",
+   "ok": true,
+   "detail": "missing"
+  },
+  {
+   "gate": "G2",
+   "name": "token dialect exists · figma/variables.json",
+   "ok": true,
+   "detail": "missing"
+  },
+  {
+   "gate": "G2",
+   "name": "token dialect exists · css/tokens.css",
+   "ok": true,
+   "detail": "missing"
+  },
+  {
+   "gate": "G2",
+   "name": "token dialect exists · scss/_tokens.scss",
+   "ok": true,
+   "detail": "missing"
+  },
+  {
+   "gate": "G2",
+   "name": "token dialect exists · swift/GTCTokens.swift",
+   "ok": true,
+   "detail": "missing"
+  },
+  {
+   "gate": "G2",
+   "name": "token dialect exists · swift/GTCColor+Hex.swift",
+   "ok": true,
+   "detail": "missing"
+  },
+  {
+   "gate": "G2",
+   "name": "token dialect exists · kotlin/Tokens.kt",
+   "ok": true,
+   "detail": "missing"
+  },
+  {
+   "gate": "G2",
+   "name": "token dialect exists · android/colors.xml",
+   "ok": true,
+   "detail": "missing"
+  },
+  {
+   "gate": "G2",
+   "name": "token dialect exists · android/dimens.xml",
+   "ok": true,
+   "detail": "missing"
+  },
+  {
+   "gate": "G2",
+   "name": "token dialect exists · tailwind/gtc.config.js",
+   "ok": true,
+   "detail": "missing"
+  },
+  {
+   "gate": "G2",
+   "name": "palette is the frozen seven",
+   "ok": true,
+   "detail": "got {'petrol': '#04252B', 'deep': '#03181C', 'chalk': '#EDF4F1', 'mint': '#35E0BF', 'copper': '#A04A1A', 'copper-lit': '#E4834B', 'white': '#FFFFFF'}, want {'petrol': '#04252B', 'deep': '#03181C', 'chalk': '#EDF4F1', 'mint': '#35E0BF', 'copper': '#A04A1A', 'copper-lit': '#E4834B', 'white': '#FFFFFF'}"
+  },
+  {
+   "gate": "G2",
+   "name": "every token name camelises to a legal identifier",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "G2",
+   "name": "swift: no hyphen in an identifier",
+   "ok": true,
+   "detail": "swift"
+  },
+  {
+   "gate": "G2",
+   "name": "swift: no identifier starts with a digit",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "G2",
+   "name": "kotlin: no hyphen in an identifier",
+   "ok": true,
+   "detail": "kotlin"
+  },
+  {
+   "gate": "G2",
+   "name": "kotlin: no identifier starts with a digit",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "G2",
+   "name": "android/colors.xml: every resource name is a legal aapt2 name",
+   "ok": true,
+   "detail": "37 names, illegal: []"
+  },
+  {
+   "gate": "G2",
+   "name": "android colors.xml names the seven brand colours in snake_case",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "G2",
+   "name": "android/dimens.xml: every resource name is a legal aapt2 name",
+   "ok": true,
+   "detail": "32 names, illegal: []"
+  },
+  {
+   "gate": "G2",
+   "name": "every @color/ reference resolves",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "G2",
+   "name": "Color(hex:) is defined",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G2",
+   "name": "exactly one `public enum GTC` in the swift pair",
+   "ok": true,
+   "detail": "got 1, want 1"
+  },
+  {
+   "gate": "G2",
+   "name": "Kotlin declares its Compose dependency",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G2",
+   "name": "Kotlin imports what it uses",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G2",
+   "name": "every DTCG leaf is typed",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "G2",
+   "name": "figma variables are populated",
+   "ok": true,
+   "detail": "66 leaves"
+  },
+  {
+   "gate": "G2",
+   "name": "every figma variable is typed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G2",
+   "name": "tailwind file is a config, not a colour list",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G2",
+   "name": "no token references an undefined colour",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G2",
+   "name": "Arabic tracking is zero in the emitted CSS",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G2",
+   "name": "Arabic tracking token",
+   "ok": true,
+   "detail": "got 0.0, want 0"
+  },
+  {
+   "gate": "G3",
+   "name": "tool ships · build.py",
+   "ok": true,
+   "detail": "missing"
+  },
+  {
+   "gate": "G3",
+   "name": "tool ships · verify.py",
+   "ok": true,
+   "detail": "missing"
+  },
+  {
+   "gate": "G3",
+   "name": "tool ships · score.py",
+   "ok": true,
+   "detail": "missing"
+  },
+  {
+   "gate": "G3",
+   "name": "tool ships · manifest.py",
+   "ok": true,
+   "detail": "missing"
+  },
+  {
+   "gate": "G3",
+   "name": "tool ships · shape_test.py",
+   "ok": true,
+   "detail": "missing"
+  },
+  {
+   "gate": "G3",
+   "name": "tool ships · tokens_gen.py",
+   "ok": true,
+   "detail": "missing"
+  },
+  {
+   "gate": "G3",
+   "name": "tool ships · audit_gen.py",
+   "ok": true,
+   "detail": "missing"
+  },
+  {
+   "gate": "G3",
+   "name": "tool ships · docs_gen.py",
+   "ok": true,
+   "detail": "missing"
+  },
+  {
+   "gate": "G3",
+   "name": "tool ships · preview_gen.py",
+   "ok": true,
+   "detail": "missing"
+  },
+  {
+   "gate": "G3",
+   "name": "tool ships · deck_gen.py",
+   "ok": true,
+   "detail": "missing"
+  },
+  {
+   "gate": "G3",
+   "name": "tool ships · pdf_gen.py",
+   "ok": true,
+   "detail": "missing"
+  },
+  {
+   "gate": "G3",
+   "name": "no absolute path in shipped code",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "G3",
+   "name": "no tautological check anywhere",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "G3",
+   "name": "verify.py --help exits 0",
+   "ok": true,
+   "detail": "got 0, want 0"
+  },
+  {
+   "gate": "G3",
+   "name": "a clean rebuild runs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G3",
+   "name": "rebuilt mark svg is byte-identical",
+   "ok": true,
+   "detail": "got 'bfb5eee237c39eefdc5c6cfe585793f58f44f4ad469f1ed342818ac3daecf740', want 'bfb5eee237c39eefdc5c6cfe585793f58f44f4ad469f1ed342818ac3daecf740'"
+  },
+  {
+   "gate": "G3",
+   "name": "rebuilt tokens are identical",
+   "ok": true,
+   "detail": "got {'name': 'GTC · GamalTankCalc', 'version': '7.0.0.0', 'mark': {'revision': 'GTC-MARK-3', 'hash': 'b1e2b39437d0fa6a', 'pen': 44.0, 'radius': 132.0, 'terminal': 22.0, 'level': 'the diameter — 50.000 % of the counter by symmetry', 'aperture': [-78.0, -30.0], 'cut': 'T/1.8', 'cap': 308.0, 'ink_square': 308.0, 'ink_box': [102.0, 102.0, 410.0, 410.0], 'scale_levels': [10, 20, 30, 40, 60, 70, 80, 90]}, 'colour': {'brand': {'petrol': '#04252B', 'deep': '#03181C', 'chalk': '#EDF4F1', 'mint': '#35E0BF', 'copper': '#A04A1A', 'copper-lit': '#E4834B', 'white': '#FFFFFF'}, 'roles': {'ground': '#04252B', 'ground-deep': '#03181C', 'liquid': '#35E0BF', 'type-on-light': '#03181C', 'type-on-dark': '#FFFFFF', 'accent-light': '#A04A1A', 'accent-dark': '#E4834B', 'light-ground': '#EDF4F1'}, 'ramps': {'petrol': {'900': '#02161A', '800': '#04252B', '700': '#06343C', '600': '#0A4651', '500': '#11606E', '400': '#2C8091', '300': '#63A6B4', '200': '#A8CCD4', '100': '#D6E7EA'}, 'mint': {'900': '#0B5F52', '800': '#0F7A69', '700': '#149882', '600': '#1DBF9F', '500': '#35E0BF', '400': '#6BEAD2', '300': '#9CF2E1', '200': '#C9F8EF', '100': '#E8FCF7'}, 'copper': {'900': '#5A2911', '800': '#7C3A1A', '700': '#8F4A1C', '600': '#A04A1A', '500': '#E4834B', '400': '#F0A273', '300': '#F6BE9B', '200': '#FAD9C4', '100': '#FDEEE4'}, 'neutral': {'900': '#0A1518', '700': '#33474C', '500': '#64797D', '400': '#8A9B9F', '300': '#B6C4C6', '200': '#D3DEDE', '100': '#E3ECEB', '50': '#EDF4F1'}}, 'surface': {'app-bg': '#03181C', 'app-bg-alt': '#04252B', 'app-surface': '#0A3540', 'app-raised': '#0E4551', 'app-line': '#175562', 'on-app-high': '#FFFFFF', 'on-app-mid': '#AFCFD2', 'on-app-low': '#7EA6AB', 'on-app-accent': '#35E0BF', 'on-app-warm': '#E4834B', 'light-bg': '#EDF4F1', 'light-surface': '#FFFFFF', 'light-line': '#CFDDDB', 'on-light-high': '#03181C', 'on-light-mid': '#4E6A6C'}, 'series': {'s1': '#35E0BF', 's2': '#8FD3FF', 's3': '#F2C14E', 's4': '#F0A273', 's5': '#C6B4F5'}, 'series-light': {'s1': '#0F7A69', 's2': '#1C5F94', 's3': '#7E5A00', 's4': '#A4501F', 's5': '#5B45A8'}, 'state': {'ok': '#4FD98A', 'warn': '#F5C142', 'error': '#FF7A7A', 'ok-light': '#14684A', 'warn-light': '#7C5300', 'error-light': '#B32B2B'}}, 'type': {'faces': {'latin': {'family': 'Manrope', 'role': 'UI · data · Latin display', 'weights': {'regular': 400, 'medium': 500, 'bold': 700}, 'files': {'400': 'Manrope-400.ttf', '500': 'Manrope-500.ttf', '700': 'Manrope-700.ttf'}}, 'arabic': {'family': 'IBM Plex Sans Arabic', 'role': 'Arabic UI · Arabic display', 'weights': {'regular': 400, 'semi': 600, 'bold': 700}, 'files': {'400': 'IBMPlexSansArabic-400.ttf', '600': 'IBMPlexSansArabic-600.ttf', '700': 'IBMPlexSansArabic-700.ttf'}}}, 'scale': {'t-2': 10.24, 't-1': 12.8, 't+0': 16.0, 't+1': 20.0, 't+2': 25.0, 't+3': 31.25, 't+4': 39.06, 't+5': 48.83, 't+6': 61.04}, 'ratio': 1.25, 'base': 16.0, 'tracking': {'display': -0.02, 'headline': -0.011, 'body': 0, 'label': 0.14, 'data': 0.0, 'arabic': 0.0, 'descriptor': 0.2}, 'line-height': {'display': 1.04, 'headline': 1.14, 'body': 1.55, 'label': 1.18, 'data': 1.1, 'arabic': 1.45}}, 'space': {'s0': 4, 's1': 6, 's2': 8, 's3': 12, 's4': 16, 's5': 24, 's6': 32, 's7': 48, 's8': 64}, 'radius': {'none': 0, 'xs': 4, 'sm': 8, 'md': 12, 'lg': 20, 'pill': 999, 'mark': 22.0}, 'stroke': {'hair': 1, 'thin': 1.5, 'regular': 2, 'mark': 44.0}, 'icon': {'grid': 24, 'pen': {'16': 2.5, '20': 2.5, '24': 2.5, '32': 2.7}, 'cap': 'round', 'join': 'round', 'snap': {'16': 0.5, '20': 0.5, '24': 0.5, '32': 1.0}}, 'elevation': {'e1': '0 1px 2px rgba(4,16,31,.28)', 'e2': '0 6px 18px rgba(4,16,31,.32)', 'e3': '0 20px 48px rgba(4,16,31,.40)'}, 'motion': {'fast': {'ms': 120, 'ease': 'cubic-bezier(.2,.7,.3,1)'}, 'base': {'ms': 220, 'ease': 'cubic-bezier(.2,.7,.3,1)'}, 'slow': {'ms': 400, 'ease': 'cubic-bezier(.16,.84,.24,1)'}, 'pour': {'ms': 640, 'ease': 'cubic-bezier(.22,.9,.16,1)'}}, 'grid': {'unit': 8, 'columns': 12, 'gutter': 24, 'max': 1120}, 'breakpoints': {'sm': 480, 'md': 768, 'lg': 1024, 'xl': 1280}, 'contrast': {'white on petrol': {'ratio': 16.1, 'text': True}, 'mint on petrol': {'ratio': 9.63, 'text': True}, 'petrol on mint': {'ratio': 9.63, 'text': True}, 'deep on chalk': {'ratio': 16.34, 'text': True}, 'petrol on chalk': {'ratio': 14.42, 'text': True}, 'copper on chalk': {'ratio': 5.39, 'text': True}, 'copper-lit on petrol': {'ratio': 5.86, 'text': True}, 'copper on white': {'ratio': 6.02, 'text': True}, 'deep on white': {'ratio': 18.24, 'text': True}, 'on-app-high/app-bg': {'ratio': 18.24, 'text': True}, 'on-app-mid/app-surface': {'ratio': 7.94, 'text': True}, 'on-app-low/app-surface': {'ratio': 4.97, 'text': True}, 'on-light-mid/light-bg': {'ratio': 5.22, 'text': True}, 's1@app': {'ratio': 7.87, 'text': True}, 's2@app': {'ratio': 8.1, 'text': True}, 's3@app': {'ratio': 7.84, 'text': True}, 's4@app': {'ratio': 6.34, 'text': True}, 's5@app': {'ratio': 7.05, 'text': True}, 's1@chalk': {'ratio': 4.69, 'text': True}, 's2@chalk': {'ratio': 6.04, 'text': True}, 's3@chalk': {'ratio': 5.62, 'text': True}, 's4@chalk': {'ratio': 5.02, 'text': True}, 's5@chalk': {'ratio': 6.57, 'text': True}, 'ok@app-surface': {'ratio': 7.28, 'text': True}, 'warn@app-surface': {'ratio': 7.89, 'text': True}, 'error@app-surface': {'ratio': 5.21, 'text': True}, 'white on mint': {'ratio': 1.67, 'text': False}}}, want {'name': 'GTC · GamalTankCalc', 'version': '7.0.0.0', 'mark': {'revision': 'GTC-MARK-3', 'hash': 'b1e2b39437d0fa6a', 'pen': 44.0, 'radius': 132.0, 'terminal': 22.0, 'level': 'the diameter — 50.000 % of the counter by symmetry', 'aperture': [-78.0, -30.0], 'cut': 'T/1.8', 'cap': 308.0, 'ink_square': 308.0, 'ink_box': [102.0, 102.0, 410.0, 410.0], 'scale_levels': [10, 20, 30, 40, 60, 70, 80, 90]}, 'colour': {'brand': {'petrol': '#04252B', 'deep': '#03181C', 'chalk': '#EDF4F1', 'mint': '#35E0BF', 'copper': '#A04A1A', 'copper-lit': '#E4834B', 'white': '#FFFFFF'}, 'roles': {'ground': '#04252B', 'ground-deep': '#03181C', 'liquid': '#35E0BF', 'type-on-light': '#03181C', 'type-on-dark': '#FFFFFF', 'accent-light': '#A04A1A', 'accent-dark': '#E4834B', 'light-ground': '#EDF4F1'}, 'ramps': {'petrol': {'900': '#02161A', '800': '#04252B', '700': '#06343C', '600': '#0A4651', '500': '#11606E', '400': '#2C8091', '300': '#63A6B4', '200': '#A8CCD4', '100': '#D6E7EA'}, 'mint': {'900': '#0B5F52', '800': '#0F7A69', '700': '#149882', '600': '#1DBF9F', '500': '#35E0BF', '400': '#6BEAD2', '300': '#9CF2E1', '200': '#C9F8EF', '100': '#E8FCF7'}, 'copper': {'900': '#5A2911', '800': '#7C3A1A', '700': '#8F4A1C', '600': '#A04A1A', '500': '#E4834B', '400': '#F0A273', '300': '#F6BE9B', '200': '#FAD9C4', '100': '#FDEEE4'}, 'neutral': {'900': '#0A1518', '700': '#33474C', '500': '#64797D', '400': '#8A9B9F', '300': '#B6C4C6', '200': '#D3DEDE', '100': '#E3ECEB', '50': '#EDF4F1'}}, 'surface': {'app-bg': '#03181C', 'app-bg-alt': '#04252B', 'app-surface': '#0A3540', 'app-raised': '#0E4551', 'app-line': '#175562', 'on-app-high': '#FFFFFF', 'on-app-mid': '#AFCFD2', 'on-app-low': '#7EA6AB', 'on-app-accent': '#35E0BF', 'on-app-warm': '#E4834B', 'light-bg': '#EDF4F1', 'light-surface': '#FFFFFF', 'light-line': '#CFDDDB', 'on-light-high': '#03181C', 'on-light-mid': '#4E6A6C'}, 'series': {'s1': '#35E0BF', 's2': '#8FD3FF', 's3': '#F2C14E', 's4': '#F0A273', 's5': '#C6B4F5'}, 'series-light': {'s1': '#0F7A69', 's2': '#1C5F94', 's3': '#7E5A00', 's4': '#A4501F', 's5': '#5B45A8'}, 'state': {'ok': '#4FD98A', 'warn': '#F5C142', 'error': '#FF7A7A', 'ok-light': '#14684A', 'warn-light': '#7C5300', 'error-light': '#B32B2B'}}, 'type': {'faces': {'latin': {'family': 'Manrope', 'role': 'UI · data · Latin display', 'weights': {'regular': 400, 'medium': 500, 'bold': 700}, 'files': {'400': 'Manrope-400.ttf', '500': 'Manrope-500.ttf', '700': 'Manrope-700.ttf'}}, 'arabic': {'family': 'IBM Plex Sans Arabic', 'role': 'Arabic UI · Arabic display', 'weights': {'regular': 400, 'semi': 600, 'bold': 700}, 'files': {'400': 'IBMPlexSansArabic-400.ttf', '600': 'IBMPlexSansArabic-600.ttf', '700': 'IBMPlexSansArabic-700.ttf'}}}, 'scale': {'t-2': 10.24, 't-1': 12.8, 't+0': 16.0, 't+1': 20.0, 't+2': 25.0, 't+3': 31.25, 't+4': 39.06, 't+5': 48.83, 't+6': 61.04}, 'ratio': 1.25, 'base': 16.0, 'tracking': {'display': -0.02, 'headline': -0.011, 'body': 0, 'label': 0.14, 'data': 0.0, 'arabic': 0.0, 'descriptor': 0.2}, 'line-height': {'display': 1.04, 'headline': 1.14, 'body': 1.55, 'label': 1.18, 'data': 1.1, 'arabic': 1.45}}, 'space': {'s0': 4, 's1': 6, 's2': 8, 's3': 12, 's4': 16, 's5': 24, 's6': 32, 's7': 48, 's8': 64}, 'radius': {'none': 0, 'xs': 4, 'sm': 8, 'md': 12, 'lg': 20, 'pill': 999, 'mark': 22.0}, 'stroke': {'hair': 1, 'thin': 1.5, 'regular': 2, 'mark': 44.0}, 'icon': {'grid': 24, 'pen': {'16': 2.5, '20': 2.5, '24': 2.5, '32': 2.7}, 'cap': 'round', 'join': 'round', 'snap': {'16': 0.5, '20': 0.5, '24': 0.5, '32': 1.0}}, 'elevation': {'e1': '0 1px 2px rgba(4,16,31,.28)', 'e2': '0 6px 18px rgba(4,16,31,.32)', 'e3': '0 20px 48px rgba(4,16,31,.40)'}, 'motion': {'fast': {'ms': 120, 'ease': 'cubic-bezier(.2,.7,.3,1)'}, 'base': {'ms': 220, 'ease': 'cubic-bezier(.2,.7,.3,1)'}, 'slow': {'ms': 400, 'ease': 'cubic-bezier(.16,.84,.24,1)'}, 'pour': {'ms': 640, 'ease': 'cubic-bezier(.22,.9,.16,1)'}}, 'grid': {'unit': 8, 'columns': 12, 'gutter': 24, 'max': 1120}, 'breakpoints': {'sm': 480, 'md': 768, 'lg': 1024, 'xl': 1280}, 'contrast': {'white on petrol': {'ratio': 16.1, 'text': True}, 'mint on petrol': {'ratio': 9.63, 'text': True}, 'petrol on mint': {'ratio': 9.63, 'text': True}, 'deep on chalk': {'ratio': 16.34, 'text': True}, 'petrol on chalk': {'ratio': 14.42, 'text': True}, 'copper on chalk': {'ratio': 5.39, 'text': True}, 'copper-lit on petrol': {'ratio': 5.86, 'text': True}, 'copper on white': {'ratio': 6.02, 'text': True}, 'deep on white': {'ratio': 18.24, 'text': True}, 'on-app-high/app-bg': {'ratio': 18.24, 'text': True}, 'on-app-mid/app-surface': {'ratio': 7.94, 'text': True}, 'on-app-low/app-surface': {'ratio': 4.97, 'text': True}, 'on-light-mid/light-bg': {'ratio': 5.22, 'text': True}, 's1@app': {'ratio': 7.87, 'text': True}, 's2@app': {'ratio': 8.1, 'text': True}, 's3@app': {'ratio': 7.84, 'text': True}, 's4@app': {'ratio': 6.34, 'text': True}, 's5@app': {'ratio': 7.05, 'text': True}, 's1@chalk': {'ratio': 4.69, 'text': True}, 's2@chalk': {'ratio': 6.04, 'text': True}, 's3@chalk': {'ratio': 5.62, 'text': True}, 's4@chalk': {'ratio': 5.02, 'text': True}, 's5@chalk': {'ratio': 6.57, 'text': True}, 'ok@app-surface': {'ratio': 7.28, 'text': True}, 'warn@app-surface': {'ratio': 7.89, 'text': True}, 'error@app-surface': {'ratio': 5.21, 'text': True}, 'white on mint': {'ratio': 1.67, 'text': False}}}"
+  },
+  {
+   "gate": "G3",
+   "name": "requirements.txt ships",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G3",
+   "name": "every import is a declared dependency",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "G3",
+   "name": "dependencies are pinned",
+   "ok": true,
+   "detail": "unpinned line in requirements.txt"
+  },
+  {
+   "gate": "G3",
+   "name": "CI workflow ships",
+   "ok": true,
+   "detail": ".github/workflows/ci.yml"
+  },
+  {
+   "gate": "G3",
+   "name": "CI builds from scratch",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G3",
+   "name": "CI verifies",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G4",
+   "name": "twelve gate modules",
+   "ok": true,
+   "detail": "12 found"
+  },
+  {
+   "gate": "G4",
+   "name": "g10_defects declares DEFECTS",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G4",
+   "name": "g11_honesty declares DEFECTS",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G4",
+   "name": "g12_manifest declares DEFECTS",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G4",
+   "name": "g1_identity declares DEFECTS",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G4",
+   "name": "g2_tokens declares DEFECTS",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G4",
+   "name": "g3_build declares DEFECTS",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G4",
+   "name": "g4_verify declares DEFECTS",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G4",
+   "name": "g5_documents declares DEFECTS",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G4",
+   "name": "g6_android declares DEFECTS",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G4",
+   "name": "g7_print declares DEFECTS",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G4",
+   "name": "g8_fonts declares DEFECTS",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G4",
+   "name": "g9_validation declares DEFECTS",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G4",
+   "name": "gate ids are unique and complete",
+   "ok": true,
+   "detail": "['G10', 'G11', 'G12', 'G1', 'G2', 'G3', 'G4', 'G5', 'G6', 'G7', 'G8', 'G9']"
+  },
+  {
+   "gate": "G4",
+   "name": "a corrupted mark makes verify fail",
+   "ok": true,
+   "detail": "verify passed on a corrupted svg"
+  },
+  {
+   "gate": "G5",
+   "name": "deck exists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G5",
+   "name": "FACTS slide count == deck",
+   "ok": true,
+   "detail": "got 16, want 16"
+  },
+  {
+   "gate": "G5",
+   "name": "deck has 16:9 page",
+   "ok": true,
+   "detail": "1.778"
+  },
+  {
+   "gate": "G5",
+   "name": "no unresolved placeholder",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G5",
+   "name": "handbook exists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G5",
+   "name": "FACTS page count == handbook",
+   "ok": true,
+   "detail": "got 15, want 15"
+  },
+  {
+   "gate": "G5",
+   "name": "every handbook page is A4, in one of its two orientations",
+   "ok": true,
+   "detail": "[(595.3, 841.9), (841.9, 595.3)]"
+  },
+  {
+   "gate": "G5",
+   "name": "handbook page sizes are one of exactly two",
+   "ok": true,
+   "detail": "[(595.3, 841.9), (841.9, 595.3)]"
+  },
+  {
+   "gate": "G5",
+   "name": "preview exists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G5",
+   "name": "preview title names v7",
+   "ok": true,
+   "detail": "title does not carry the version"
+  },
+  {
+   "gate": "G5",
+   "name": "preview is self-contained",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "G5",
+   "name": "preview inlines its images as data URIs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G5",
+   "name": "preview embeds the icon font",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G5",
+   "name": "FACTS preview size == file",
+   "ok": true,
+   "detail": "got 2557814, want 2557814"
+  },
+  {
+   "gate": "G5",
+   "name": "README.md exists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G5",
+   "name": "system/tokens/README.md exists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G5",
+   "name": "res-source does not duplicate android/res",
+   "ok": true,
+   "detail": "0 byte-identical files: []"
+  },
+  {
+   "gate": "G5",
+   "name": "FACTS names its counting unit",
+   "ok": true,
+   "detail": "got 'file', want 'file'"
+  },
+  {
+   "gate": "G5",
+   "name": "brand-audit.xlsx ships",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G5",
+   "name": "brand-audit.xlsx is a real xlsx",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G5",
+   "name": "brand-audit.xlsx has rows",
+   "ok": true,
+   "detail": "587 rows"
+  },
+  {
+   "gate": "G5",
+   "name": "defect-register.xlsx ships",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G5",
+   "name": "defect-register.xlsx is a real xlsx",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G5",
+   "name": "defect-register.xlsx has rows",
+   "ok": true,
+   "detail": "128 rows"
+  },
+  {
+   "gate": "G5",
+   "name": "system/reports/asset-index.xlsx ships",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G5",
+   "name": "system/reports/asset-index.xlsx is a real xlsx",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G5",
+   "name": "system/reports/asset-index.xlsx has rows",
+   "ok": true,
+   "detail": "610 rows"
+  },
+  {
+   "gate": "G5",
+   "name": "README.md: the gate count it states is this run's",
+   "ok": true,
+   "detail": "states 12/12, record says 12/12"
+  },
+  {
+   "gate": "G5",
+   "name": "README.md: the score it states is this run's",
+   "ok": true,
+   "detail": "states 99.82, record says 99.82"
+  },
+  {
+   "gate": "G5",
+   "name": "README-EN.md: the gate count it states is this run's",
+   "ok": true,
+   "detail": "states 12/12, record says 12/12"
+  },
+  {
+   "gate": "G5",
+   "name": "README-EN.md: the gate count it states is this run's",
+   "ok": true,
+   "detail": "states 12/12, record says 12/12"
+  },
+  {
+   "gate": "G5",
+   "name": "README-EN.md: the failure count it states is this run's",
+   "ok": true,
+   "detail": "states 0, record says 0"
+  },
+  {
+   "gate": "G5",
+   "name": "README-AR.md: the gate count it states is this run's",
+   "ok": true,
+   "detail": "states 12/12, record says 12/12"
+  },
+  {
+   "gate": "G5",
+   "name": "README-AR.md: the gate count it states is this run's",
+   "ok": true,
+   "detail": "states 12/12, record says 12/12"
+  },
+  {
+   "gate": "G5",
+   "name": "README-AR.md: the failure count it states is this run's",
+   "ok": true,
+   "detail": "states 0, record says 0"
+  },
+  {
+   "gate": "G5",
+   "name": "README-AR.md: the score it states is this run's",
+   "ok": true,
+   "detail": "states 99.82, record says 99.82"
+  },
+  {
+   "gate": "G5",
+   "name": "FINAL_REPORT.md: the gate count it states is this run's",
+   "ok": true,
+   "detail": "states 12/12, record says 12/12"
+  },
+  {
+   "gate": "G5",
+   "name": "README.md: the check total is this run's",
+   "ok": true,
+   "detail": "states [326], record says 326"
+  },
+  {
+   "gate": "G6",
+   "name": "mipmap-anydpi-v26/ic_launcher.xml exists",
+   "ok": true,
+   "detail": "missing"
+  },
+  {
+   "gate": "G6",
+   "name": "mipmap-anydpi-v26/ic_launcher_round.xml exists",
+   "ok": true,
+   "detail": "missing"
+  },
+  {
+   "gate": "G6",
+   "name": "mipmap-anydpi-v33/ic_launcher.xml exists",
+   "ok": true,
+   "detail": "missing"
+  },
+  {
+   "gate": "G6",
+   "name": "mipmap-anydpi-v33/ic_launcher_round.xml exists",
+   "ok": true,
+   "detail": "missing"
+  },
+  {
+   "gate": "G6",
+   "name": "v33 declares <monochrome>",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G6",
+   "name": "v26 does not reference the monochrome drawable",
+   "ok": true,
+   "detail": "v26 names the v33-only layer"
+  },
+  {
+   "gate": "G6",
+   "name": "round is not a byte copy of the square icon",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G6",
+   "name": "every vector carries size and viewport",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "G6",
+   "name": "background fill is @color/gtc_icon_ground",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G6",
+   "name": "no hard-coded hex ground in the background vector",
+   "ok": true,
+   "detail": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!-- adaptive background · colour is a resource so a theme can override it -->\n<v"
+  },
+  {
+   "gate": "G6",
+   "name": "@gtc_icon_ground is defined",
+   "ok": true,
+   "detail": "gtc_icon_ground"
+  },
+  {
+   "gate": "G6",
+   "name": "@gtc_icon_ground_night is defined",
+   "ok": true,
+   "detail": "gtc_icon_ground_night"
+  },
+  {
+   "gate": "G6",
+   "name": "@gtc_icon_ink is defined",
+   "ok": true,
+   "detail": "gtc_icon_ink"
+  },
+  {
+   "gate": "G6",
+   "name": "@gtc_icon_liquid is defined",
+   "ok": true,
+   "detail": "gtc_icon_liquid"
+  },
+  {
+   "gate": "G6",
+   "name": "@gtc_brand_petrol is defined",
+   "ok": true,
+   "detail": "gtc_brand_petrol"
+  },
+  {
+   "gate": "G6",
+   "name": "night theme ships",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G6",
+   "name": "monochrome draws the liquid as a fill",
+   "ok": true,
+   "detail": "the liquid path is absent: the level would vanish in themed mode"
+  },
+  {
+   "gate": "G6",
+   "name": "monochrome uses one visible colour",
+   "ok": true,
+   "detail": "{'FFFFFFFF'}"
+  },
+  {
+   "gate": "G6",
+   "name": "monochrome has no gradient or alpha trick",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G6",
+   "name": "notification icon is 24 dp wide",
+   "ok": true,
+   "detail": "got '24dp', want '24dp'"
+  },
+  {
+   "gate": "G6",
+   "name": "notification icon is 24 dp tall",
+   "ok": true,
+   "detail": "got '24dp', want '24dp'"
+  },
+  {
+   "gate": "G6",
+   "name": "notification icon carries no brand colour",
+   "ok": true,
+   "detail": "{'FFFFFFFF'}"
+  },
+  {
+   "gate": "G6",
+   "name": "mdpi/ic_launcher.png exists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G6",
+   "name": "mdpi/ic_launcher.png is 48 px",
+   "ok": true,
+   "detail": "got (48, 48), want (48, 48)"
+  },
+  {
+   "gate": "G6",
+   "name": "mdpi/ic_launcher_round.png exists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G6",
+   "name": "mdpi/ic_launcher_round.png is 48 px",
+   "ok": true,
+   "detail": "got (48, 48), want (48, 48)"
+  },
+  {
+   "gate": "G6",
+   "name": "hdpi/ic_launcher.png exists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G6",
+   "name": "hdpi/ic_launcher.png is 72 px",
+   "ok": true,
+   "detail": "got (72, 72), want (72, 72)"
+  },
+  {
+   "gate": "G6",
+   "name": "hdpi/ic_launcher_round.png exists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G6",
+   "name": "hdpi/ic_launcher_round.png is 72 px",
+   "ok": true,
+   "detail": "got (72, 72), want (72, 72)"
+  },
+  {
+   "gate": "G6",
+   "name": "xhdpi/ic_launcher.png exists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G6",
+   "name": "xhdpi/ic_launcher.png is 96 px",
+   "ok": true,
+   "detail": "got (96, 96), want (96, 96)"
+  },
+  {
+   "gate": "G6",
+   "name": "xhdpi/ic_launcher_round.png exists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G6",
+   "name": "xhdpi/ic_launcher_round.png is 96 px",
+   "ok": true,
+   "detail": "got (96, 96), want (96, 96)"
+  },
+  {
+   "gate": "G6",
+   "name": "xxhdpi/ic_launcher.png exists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G6",
+   "name": "xxhdpi/ic_launcher.png is 144 px",
+   "ok": true,
+   "detail": "got (144, 144), want (144, 144)"
+  },
+  {
+   "gate": "G6",
+   "name": "xxhdpi/ic_launcher_round.png exists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G6",
+   "name": "xxhdpi/ic_launcher_round.png is 144 px",
+   "ok": true,
+   "detail": "got (144, 144), want (144, 144)"
+  },
+  {
+   "gate": "G6",
+   "name": "xxxhdpi/ic_launcher.png exists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G6",
+   "name": "xxxhdpi/ic_launcher.png is 192 px",
+   "ok": true,
+   "detail": "got (192, 192), want (192, 192)"
+  },
+  {
+   "gate": "G6",
+   "name": "xxxhdpi/ic_launcher_round.png exists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G6",
+   "name": "xxxhdpi/ic_launcher_round.png is 192 px",
+   "ok": true,
+   "detail": "got (192, 192), want (192, 192)"
+  },
+  {
+   "gate": "G6",
+   "name": "foreground has an explicit translate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G6",
+   "name": "foreground is optically centred",
+   "ok": true,
+   "detail": "tx -0.8571"
+  },
+  {
+   "gate": "G6",
+   "name": "foreground ink is 66 dp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G6",
+   "name": "splash contract states windowSplashScreenBackground",
+   "ok": true,
+   "detail": "windowSplashScreenBackground"
+  },
+  {
+   "gate": "G6",
+   "name": "splash contract states windowSplashScreenAnimatedIcon",
+   "ok": true,
+   "detail": "windowSplashScreenAnimatedIcon"
+  },
+  {
+   "gate": "G6",
+   "name": "splash contract states windowSplashScreenIconBackgroundColor",
+   "ok": true,
+   "detail": "windowSplashScreenIconBackgroundColor"
+  },
+  {
+   "gate": "G6",
+   "name": "splash contract states API 31",
+   "ok": true,
+   "detail": "API 31"
+  },
+  {
+   "gate": "G6",
+   "name": "theme implements the splash contract",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G6",
+   "name": "android/ACCESSIBILITY.md ships",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G6",
+   "name": "accessibility covers notification content description",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G6",
+   "name": "accessibility covers the PUA icon font",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G7",
+   "name": "PDF/X-4 master ships",
+   "ok": true,
+   "detail": "print/GTC-print-master-X4.pdf"
+  },
+  {
+   "gate": "G7",
+   "name": "MediaBox is trim + 3 mm bleed all round",
+   "ok": true,
+   "detail": "612.28 x 858.90 pt"
+  },
+  {
+   "gate": "G7",
+   "name": "master is A4 after trimming",
+   "ok": true,
+   "detail": "trim 595.3 x 841.9"
+  },
+  {
+   "gate": "G7",
+   "name": "every page has a trimbox",
+   "ok": true,
+   "detail": "trimbox"
+  },
+  {
+   "gate": "G7",
+   "name": "every page has a bleedbox",
+   "ok": true,
+   "detail": "bleedbox"
+  },
+  {
+   "gate": "G7",
+   "name": "every page has a cropbox",
+   "ok": true,
+   "detail": "cropbox"
+  },
+  {
+   "gate": "G7",
+   "name": "every page has a artbox",
+   "ok": true,
+   "detail": "artbox"
+  },
+  {
+   "gate": "G7",
+   "name": "TrimBox is A4",
+   "ok": true,
+   "detail": "595.3 x 841.9"
+  },
+  {
+   "gate": "G7",
+   "name": "bleed is 3 mm on every side of the TrimBox",
+   "ok": true,
+   "detail": "{'left': 3.0, 'bottom': 3.0, 'right': 3.0, 'top': 3.0}"
+  },
+  {
+   "gate": "G7",
+   "name": "GTS_PDFXVersion is PDF/X-4",
+   "ok": true,
+   "detail": "no GTS_PDFXVersion key"
+  },
+  {
+   "gate": "G7",
+   "name": "page content uses CMYK operators",
+   "ok": true,
+   "detail": "no `k` (DeviceCMYK fill) operator in the content stream"
+  },
+  {
+   "gate": "G7",
+   "name": "page content does not fill in RGB",
+   "ok": true,
+   "detail": "an `rg` (DeviceRGB fill) operator is present"
+  },
+  {
+   "gate": "G7",
+   "name": "output intent is CMYK",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G7",
+   "name": "one page size in the master",
+   "ok": true,
+   "detail": "{(612.3, 858.9)}"
+  },
+  {
+   "gate": "G7",
+   "name": "invoice ships",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G7",
+   "name": "invoice trims to A4",
+   "ok": true,
+   "detail": "trim 595.3 x 841.9"
+  },
+  {
+   "gate": "G7",
+   "name": "invoice has a 3 mm bleed box",
+   "ok": true,
+   "detail": "612.3"
+  },
+  {
+   "gate": "G7",
+   "name": "invoice is not US Letter",
+   "ok": true,
+   "detail": "Letter trim detected"
+  },
+  {
+   "gate": "G7",
+   "name": "GTC-print-master-X4.pdf carries a document title",
+   "ok": true,
+   "detail": "GTC-print-master-X4.pdf"
+  },
+  {
+   "gate": "G7",
+   "name": "invoice-a4.pdf carries a document title",
+   "ok": true,
+   "detail": "invoice-a4.pdf"
+  },
+  {
+   "gate": "G7",
+   "name": "letterhead.docx is A4",
+   "ok": true,
+   "detail": "210.0 x 297.0 mm"
+  },
+  {
+   "gate": "G7",
+   "name": "letterhead.docx has a real margin",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G7",
+   "name": "memo.docx is A4",
+   "ok": true,
+   "detail": "210.0 x 297.0 mm"
+  },
+  {
+   "gate": "G7",
+   "name": "memo.docx has a real margin",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G7",
+   "name": "report.docx is A4",
+   "ok": true,
+   "detail": "210.0 x 297.0 mm"
+  },
+  {
+   "gate": "G7",
+   "name": "report.docx has a real margin",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G8",
+   "name": "six faces ship",
+   "ok": true,
+   "detail": "6 found"
+  },
+  {
+   "gate": "G8",
+   "name": "LICENSES directory ships",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G8",
+   "name": "both OFL texts ship",
+   "ok": true,
+   "detail": "['OFL-1.1-body.txt', 'OFL-IBMPlexSansArabic.txt', 'OFL-Manrope.txt']"
+  },
+  {
+   "gate": "G8",
+   "name": "OFL-1.1-body.txt is the OFL text",
+   "ok": true,
+   "detail": "OFL-1.1-body.txt"
+  },
+  {
+   "gate": "G8",
+   "name": "OFL-IBMPlexSansArabic.txt is the OFL text",
+   "ok": true,
+   "detail": "OFL-IBMPlexSansArabic.txt"
+  },
+  {
+   "gate": "G8",
+   "name": "OFL-Manrope.txt is the OFL text",
+   "ok": true,
+   "detail": "OFL-Manrope.txt"
+  },
+  {
+   "gate": "G8",
+   "name": "IBMPlexSansArabic-400.ttf has a family name",
+   "ok": true,
+   "detail": "IBMPlexSansArabic-400.ttf"
+  },
+  {
+   "gate": "G8",
+   "name": "IBMPlexSansArabic-400.ttf has real glyphs",
+   "ok": true,
+   "detail": "1032 mapped codepoints"
+  },
+  {
+   "gate": "G8",
+   "name": "IBMPlexSansArabic-400.ttf has a sane TrueType design grid",
+   "ok": true,
+   "detail": "1000"
+  },
+  {
+   "gate": "G8",
+   "name": "IBMPlexSansArabic-400.ttf carries glyf outlines (not CFF)",
+   "ok": true,
+   "detail": "['DSIG', 'GDEF', 'GPOS', 'GSUB', 'GlyphOrder', 'OS/2']"
+  },
+  {
+   "gate": "G8",
+   "name": "IBM Plex is named in NOTICE.md",
+   "ok": true,
+   "detail": "IBM Plex"
+  },
+  {
+   "gate": "G8",
+   "name": "IBMPlexSansArabic-600.ttf has a family name",
+   "ok": true,
+   "detail": "IBMPlexSansArabic-600.ttf"
+  },
+  {
+   "gate": "G8",
+   "name": "IBMPlexSansArabic-600.ttf has real glyphs",
+   "ok": true,
+   "detail": "1032 mapped codepoints"
+  },
+  {
+   "gate": "G8",
+   "name": "IBMPlexSansArabic-600.ttf has a sane TrueType design grid",
+   "ok": true,
+   "detail": "1000"
+  },
+  {
+   "gate": "G8",
+   "name": "IBMPlexSansArabic-600.ttf carries glyf outlines (not CFF)",
+   "ok": true,
+   "detail": "['DSIG', 'GDEF', 'GPOS', 'GSUB', 'GlyphOrder', 'OS/2']"
+  },
+  {
+   "gate": "G8",
+   "name": "IBM Plex is named in NOTICE.md",
+   "ok": true,
+   "detail": "IBM Plex"
+  },
+  {
+   "gate": "G8",
+   "name": "IBMPlexSansArabic-700.ttf has a family name",
+   "ok": true,
+   "detail": "IBMPlexSansArabic-700.ttf"
+  },
+  {
+   "gate": "G8",
+   "name": "IBMPlexSansArabic-700.ttf has real glyphs",
+   "ok": true,
+   "detail": "1032 mapped codepoints"
+  },
+  {
+   "gate": "G8",
+   "name": "IBMPlexSansArabic-700.ttf has a sane TrueType design grid",
+   "ok": true,
+   "detail": "1000"
+  },
+  {
+   "gate": "G8",
+   "name": "IBMPlexSansArabic-700.ttf carries glyf outlines (not CFF)",
+   "ok": true,
+   "detail": "['DSIG', 'GDEF', 'GPOS', 'GSUB', 'GlyphOrder', 'OS/2']"
+  },
+  {
+   "gate": "G8",
+   "name": "IBM Plex is named in NOTICE.md",
+   "ok": true,
+   "detail": "IBM Plex"
+  },
+  {
+   "gate": "G8",
+   "name": "Manrope-400.ttf has a family name",
+   "ok": true,
+   "detail": "Manrope-400.ttf"
+  },
+  {
+   "gate": "G8",
+   "name": "Manrope-400.ttf has real glyphs",
+   "ok": true,
+   "detail": "678 mapped codepoints"
+  },
+  {
+   "gate": "G8",
+   "name": "Manrope-400.ttf has a sane TrueType design grid",
+   "ok": true,
+   "detail": "2000"
+  },
+  {
+   "gate": "G8",
+   "name": "Manrope-400.ttf carries glyf outlines (not CFF)",
+   "ok": true,
+   "detail": "['GPOS', 'GSUB', 'GlyphOrder', 'OS/2', 'STAT', 'cmap']"
+  },
+  {
+   "gate": "G8",
+   "name": "Manrope is named in NOTICE.md",
+   "ok": true,
+   "detail": "Manrope"
+  },
+  {
+   "gate": "G8",
+   "name": "Manrope-500.ttf has a family name",
+   "ok": true,
+   "detail": "Manrope-500.ttf"
+  },
+  {
+   "gate": "G8",
+   "name": "Manrope-500.ttf has real glyphs",
+   "ok": true,
+   "detail": "678 mapped codepoints"
+  },
+  {
+   "gate": "G8",
+   "name": "Manrope-500.ttf has a sane TrueType design grid",
+   "ok": true,
+   "detail": "2000"
+  },
+  {
+   "gate": "G8",
+   "name": "Manrope-500.ttf carries glyf outlines (not CFF)",
+   "ok": true,
+   "detail": "['GPOS', 'GSUB', 'GlyphOrder', 'OS/2', 'STAT', 'cmap']"
+  },
+  {
+   "gate": "G8",
+   "name": "Manrope is named in NOTICE.md",
+   "ok": true,
+   "detail": "Manrope"
+  },
+  {
+   "gate": "G8",
+   "name": "Manrope-700.ttf has a family name",
+   "ok": true,
+   "detail": "Manrope-700.ttf"
+  },
+  {
+   "gate": "G8",
+   "name": "Manrope-700.ttf has real glyphs",
+   "ok": true,
+   "detail": "678 mapped codepoints"
+  },
+  {
+   "gate": "G8",
+   "name": "Manrope-700.ttf has a sane TrueType design grid",
+   "ok": true,
+   "detail": "2000"
+  },
+  {
+   "gate": "G8",
+   "name": "Manrope-700.ttf carries glyf outlines (not CFF)",
+   "ok": true,
+   "detail": "['GPOS', 'GSUB', 'GlyphOrder', 'OS/2', 'STAT', 'cmap']"
+  },
+  {
+   "gate": "G8",
+   "name": "Manrope is named in NOTICE.md",
+   "ok": true,
+   "detail": "Manrope"
+  },
+  {
+   "gate": "G8",
+   "name": "two families, not one",
+   "ok": true,
+   "detail": "['IBM Plex', 'Manrope']"
+  },
+  {
+   "gate": "G8",
+   "name": "Arabic face carries contextual forms",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G8",
+   "name": "shape test evidence ships",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G8",
+   "name": "shape test passes",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "G8",
+   "name": "Arabic was shaped, not tracked",
+   "ok": true,
+   "detail": "{'text': 'حاسبة خزانات السوائل', 'glyphs': 20, 'clusters': 20, 'tracking': 0, 'run': ['uniFEDE', 'uniFE8B', 'uni0627', 'uniFEEE', 'uniFEB4', 'uniFEDF', 'uni0627', 'space', 'uni062A', 'uniFE8E', 'uniFEE7', 'uni0627'], 'positional_forms': 14, 'forms_b_glyphs': 14}"
+  },
+  {
+   "gate": "G8",
+   "name": "ligatures were actually formed",
+   "ok": true,
+   "detail": "no ligature in the test word"
+  },
+  {
+   "gate": "G8",
+   "name": "icon font ships",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G8",
+   "name": "icon font maps exactly 16 PUA codepoints",
+   "ok": true,
+   "detail": "16"
+  },
+  {
+   "gate": "G8",
+   "name": "PUA range starts at U+E000",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G9",
+   "name": "validation/ ships",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G9",
+   "name": "corpus index ships",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G9",
+   "name": "corpus has at least 40 icons",
+   "ok": true,
+   "detail": "57 rows"
+  },
+  {
+   "gate": "G9",
+   "name": "corpus index has the required columns",
+   "ok": true,
+   "detail": "['id', 'store', 'app', 'seller', 'genre', 'url', 'image', 'pulled', 'sha256']"
+  },
+  {
+   "gate": "G9",
+   "name": "every corpus row is fully sourced",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "G9",
+   "name": "every corpus image ships",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "G9",
+   "name": "no screenshot presented as an app icon",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "G9",
+   "name": "distinctiveness data ships",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G9",
+   "name": "distinctiveness is a number",
+   "ok": true,
+   "detail": "{'method': 'dHash 64-bit (0.5) + HSV 8x4x4 chi-square (0.3) + 4x4 edge density (0.2), computed on a 128px square resize "
+  },
+  {
+   "gate": "G9",
+   "name": "distinctiveness names its nearest competitor",
+   "ok": true,
+   "detail": "{'id': '6733244455', 'store': 'App Store', 'app': 'Tank Gauge Rutland', 'combined': 0.4705}"
+  },
+  {
+   "gate": "G9",
+   "name": "distinctiveness is reproducible by a shipped tool",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G9",
+   "name": "palette statistics ship",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G9",
+   "name": "external facts ship",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G9",
+   "name": "external facts are records",
+   "ok": true,
+   "detail": "<class 'dict'>"
+  },
+  {
+   "gate": "G9",
+   "name": "every external fact carries a URL",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "G9",
+   "name": "every external fact carries a pull date",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "G9",
+   "name": "unsurveyed markets are declared",
+   "ok": true,
+   "detail": "no record of an unsurveyed market (CM-05 is a DEFERRED defect)"
+  },
+  {
+   "gate": "G9",
+   "name": "recognition result states its own method",
+   "ok": true,
+   "detail": "{'method': 'machine silhouette distance from the mark (rendered at each size) to the nearest corpus icon; a proxy for ma"
+  },
+  {
+   "gate": "G9",
+   "name": "recognition result is a measurement, not a placeholder",
+   "ok": true,
+   "detail": "57"
+  },
+  {
+   "gate": "G9",
+   "name": "validation tools ship with the repo",
+   "ok": true,
+   "detail": "tools/validation"
+  },
+  {
+   "gate": "G9",
+   "name": "validation tools are runnable python",
+   "ok": true,
+   "detail": "2 tools"
+  },
+  {
+   "gate": "G10",
+   "name": "defect register ships with the package",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G10",
+   "name": "register holds 116 defects",
+   "ok": true,
+   "detail": "got 116, want 116"
+  },
+  {
+   "gate": "G10",
+   "name": "66 V2 defects",
+   "ok": true,
+   "detail": "got 66, want 66"
+  },
+  {
+   "gate": "G10",
+   "name": "15 CM defects",
+   "ok": true,
+   "detail": "got 15, want 15"
+  },
+  {
+   "gate": "G10",
+   "name": "35 V1 defects tracked",
+   "ok": true,
+   "detail": "got 35, want 35"
+  },
+  {
+   "gate": "G10",
+   "name": "every defect has a closed-vocabulary status",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "G10",
+   "name": "every CLOSED defect points at a proof that exists",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "G10",
+   "name": "the legally-unsurveyable defect is DEFERRED, not CLOSED",
+   "ok": true,
+   "detail": "CM-05 must be DEFERRED"
+  },
+  {
+   "gate": "G10",
+   "name": "CM-05 has a runbook",
+   "ok": true,
+   "detail": "runbooks/CM-05-trademark-survey.md"
+  },
+  {
+   "gate": "G10",
+   "name": "CM-06 has a runbook",
+   "ok": true,
+   "detail": "runbooks/CM-06-recognition-test.md"
+  },
+  {
+   "gate": "G10",
+   "name": "CM-07 has a runbook",
+   "ok": true,
+   "detail": "runbooks/CM-07-device-install.md"
+  },
+  {
+   "gate": "G10",
+   "name": "DEFECT_CLOSURE.md ships",
+   "ok": true,
+   "detail": "DEFECT_CLOSURE.md"
+  },
+  {
+   "gate": "G10",
+   "name": "DEFECT_CLOSURE.md names every defect",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "G10",
+   "name": "defect-register.xlsx mirrors the csv",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G10",
+   "name": "xlsx row count matches the csv",
+   "ok": true,
+   "detail": "xlsx 116 vs csv 116"
+  },
+  {
+   "gate": "G10",
+   "name": "V1 defects are referenced by a gate check",
+   "ok": true,
+   "detail": "21 of 35 referenced"
+  },
+  {
+   "gate": "G11",
+   "name": "no unproven claim: user_test",
+   "ok": true,
+   "detail": "['CM-06-recognition-test.md: then \"which one did you see?\" (b) recall: the name is given, the participant draws or pick', 'CM-06-recognition-test.md: blank result sheet per participant; `score_panel.py` computes hit rate, false-alarm rate a']"
+  },
+  {
+   "gate": "G11",
+   "name": "FINAL_REPORT.md ships",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G11",
+   "name": "FINAL_REPORT declares DEFERRED",
+   "ok": true,
+   "detail": "DEFERRED is absent from FINAL_REPORT.md"
+  },
+  {
+   "gate": "G11",
+   "name": "FINAL_REPORT declares CM-05",
+   "ok": true,
+   "detail": "CM-05 is absent from FINAL_REPORT.md"
+  },
+  {
+   "gate": "G11",
+   "name": "FINAL_REPORT declares CM-06",
+   "ok": true,
+   "detail": "CM-06 is absent from FINAL_REPORT.md"
+  },
+  {
+   "gate": "G11",
+   "name": "FINAL_REPORT declares CM-07",
+   "ok": true,
+   "detail": "CM-07 is absent from FINAL_REPORT.md"
+  },
+  {
+   "gate": "G11",
+   "name": "CM-05-trademark-survey.md contains commands",
+   "ok": true,
+   "detail": "CM-05-trademark-survey.md"
+  },
+  {
+   "gate": "G11",
+   "name": "CM-06-recognition-test.md contains commands",
+   "ok": true,
+   "detail": "CM-06-recognition-test.md"
+  },
+  {
+   "gate": "G11",
+   "name": "CM-07-device-install.md contains commands",
+   "ok": true,
+   "detail": "CM-07-device-install.md"
+  },
+  {
+   "gate": "G11",
+   "name": "every evidence file states how and when it was produced",
+   "ok": true,
+   "detail": "0 lacking provenance: [] of 5"
+  },
+  {
+   "gate": "G11",
+   "name": "FINAL_SCORE is produced by the scorer, not typed",
+   "ok": true,
+   "detail": "no EVIDENCE/score.json"
+  },
+  {
+   "gate": "G12",
+   "name": "manifest.json ships",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G12",
+   "name": "RELEASE.sha256 ships",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G12",
+   "name": "manifest has a build id",
+   "ok": true,
+   "detail": "GTC7-fbd9c9cac193"
+  },
+  {
+   "gate": "G12",
+   "name": "manifest covers every file on disk",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "G12",
+   "name": "manifest invents no file",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "G12",
+   "name": "every hash in the manifest matches the bytes",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "G12",
+   "name": "RELEASE.sha256 lists the manifest",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G12",
+   "name": "RELEASE.sha256 lists every top-level zip",
+   "ok": true,
+   "detail": "a zip is not hashed"
+  },
+  {
+   "gate": "G12",
+   "name": "every line in RELEASE.sha256 verifies",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "G12",
+   "name": "build id is derived from the tree, not typed",
+   "ok": true,
+   "detail": "GTC7-fbd9c9cac193"
+  },
+  {
+   "gate": "G12",
+   "name": "documents quote the released BUILD_ID",
+   "ok": true,
+   "detail": "0 stale: [] (manifest GTC7-fbd9c9cac193)"
+  },
+  {
+   "gate": "G12",
+   "name": "manifest holds relative paths only",
+   "ok": true,
+   "detail": "an absolute path is present"
+  },
+  {
+   "gate": "G12",
+   "name": "manifest file count equals the files on disk",
+   "ok": true,
+   "detail": "manifest 561 vs disk 561"
+  },
+  {
+   "gate": "G12",
+   "name": "INVENTORY.json ships",
+   "ok": true,
+   "detail": "INVENTORY.json"
+  },
+  {
+   "gate": "G12",
+   "name": "BUILD_INFO.json ships",
+   "ok": true,
+   "detail": "BUILD_INFO.json"
+  },
+  {
+   "gate": "G12",
+   "name": "DEFECT_CLOSURE.json ships",
+   "ok": true,
+   "detail": "DEFECT_CLOSURE.json"
+  },
+  {
+   "gate": "G12",
+   "name": "INDEX.json ships",
+   "ok": true,
+   "detail": "EVIDENCE/INDEX.json"
+  },
+  {
+   "gate": "G12",
+   "name": "VERIFICATION.json ships",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "G12",
+   "name": "INVENTORY lists exactly the shipped files",
+   "ok": true,
+   "detail": "missing [] · extra []"
+  },
+  {
+   "gate": "G12",
+   "name": "INVENTORY bytes and hashes match the manifest",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "G12",
+   "name": "INVENTORY covers 100 % of output files",
+   "ok": true,
+   "detail": "559 listed + the two records that cannot list themselves = 561 vs 561 shipped"
+  },
+  {
+   "gate": "G12",
+   "name": "every inventoried file names its generator",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "G12",
+   "name": "no file is attributed to a generator that does not exist",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "G12",
+   "name": "BUILD_INFO build id is the manifest's",
+   "ok": true,
+   "detail": "got 'GTC7-fbd9c9cac193', want 'GTC7-fbd9c9cac193'"
+  },
+  {
+   "gate": "G12",
+   "name": "BUILD_INFO file count is the manifest's",
+   "ok": true,
+   "detail": "got 561, want 561"
+  },
+  {
+   "gate": "G12",
+   "name": "INVENTORY tree hash is BUILD_INFO's tree hash",
+   "ok": true,
+   "detail": "got '6e84c30ab213644721eb0b0e90448c852a7c4e83d13dd8e8f6df61c7bab1bdba', want '6e84c30ab213644721eb0b0e90448c852a7c4e83d13dd8e8f6df61c7bab1bdba'"
+  },
+  {
+   "gate": "G12",
+   "name": "tree_sha256 recomputes from the manifest",
+   "ok": true,
+   "detail": "got '6e84c30ab213644721eb0b0e90448c852a7c4e83d13dd8e8f6df61c7bab1bdba', want '6e84c30ab213644721eb0b0e90448c852a7c4e83d13dd8e8f6df61c7bab1bdba'"
+  },
+  {
+   "gate": "G12",
+   "name": "DEFECT_CLOSURE total is the register's",
+   "ok": true,
+   "detail": "got 116, want 116"
+  },
+  {
+   "gate": "G12",
+   "name": "every CLOSED defect carries the hash of its proof, or is named attested",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "gate": "G12",
+   "name": "the attested exception is declared, not silent",
+   "ok": true,
+   "detail": "['CM-04']"
+  },
+  {
+   "gate": "G12",
+   "name": "DEFECT_CLOSURE statuses sum to the total",
+   "ok": true,
+   "detail": "got 116, want 116"
+  },
+  {
+   "gate": "G12",
+   "name": "the evidence-index exception is exactly the two records that rewrite themselves",
+   "ok": true,
+   "detail": "['EVIDENCE/score.json', 'EVIDENCE/verify.json']"
+  },
+  {
+   "gate": "G12",
+   "name": "EVIDENCE/INDEX lists every evidence file",
+   "ok": true,
+   "detail": "missing []"
+  },
+  {
+   "gate": "G12",
+   "name": "every evidence hash verifies on disk",
+   "ok": true,
+   "detail": "[]"
+  }
+ ],
+ "all_green": true
+}

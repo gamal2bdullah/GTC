@@ -1,0 +1,34 @@
+{
+  "build_id": "GTC7-fbd9c9cac193",
+  "generated": "2026-07-14T00:00:00Z",
+  "method": "every file under EVIDENCE/ except this index, hashed at write time (tools/engine/records3.py)",
+  "count": 2,
+  "attested_not_hashed": [
+    "EVIDENCE/score.json",
+    "EVIDENCE/verify.json"
+  ],
+  "attested_reason": "verify.json and score.json are rewritten by the tools that read them on every run, so an index shipped inside the tree can never match them. They are named here and hashed by manifest.json instead; the gate checks that this is the only exception.",
+  "note": "EVIDENCE/ is attested by manifest.json's build_id_excludes, not hashed into the tree: the record cannot contain its own hash.",
+  "files": [
+    {
+      "path": "EVIDENCE/reproducibility.json",
+      "bytes": 610,
+      "sha256": "b586414966010c8946ac2a0f705f693e192b8e20e03b3b1be59a87c252894a52",
+      "producer": "tools/reproduce.py",
+      "build_id": "GTC7-fbd9c9cac193",
+      "related_criteria": [
+        "M"
+      ]
+    },
+    {
+      "path": "EVIDENCE/shape_test.json",
+      "bytes": 2839,
+      "sha256": "3215a4e9fbed1d0530a9bd0ad88d98a158d59ce3562e8b610c6935c760449573",
+      "producer": "tools/shape_test.py",
+      "build_id": "GTC7-fbd9c9cac193",
+      "related_criteria": [
+        "F"
+      ]
+    }
+  ]
+}
