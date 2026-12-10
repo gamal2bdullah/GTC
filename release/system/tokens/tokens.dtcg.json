@@ -1,0 +1,415 @@
+{
+ "$description": "GTC v7 design tokens — canonical: tokens.json",
+ "$type": "color",
+ "brand": {
+  "$type": "color",
+  "$value": {
+   "petrol": {
+    "$value": "#04252B",
+    "$type": "color"
+   },
+   "deep": {
+    "$value": "#03181C",
+    "$type": "color"
+   },
+   "chalk": {
+    "$value": "#EDF4F1",
+    "$type": "color"
+   },
+   "mint": {
+    "$value": "#35E0BF",
+    "$type": "color"
+   },
+   "copper": {
+    "$value": "#A04A1A",
+    "$type": "color"
+   },
+   "copperLit": {
+    "$value": "#E4834B",
+    "$type": "color"
+   },
+   "white": {
+    "$value": "#FFFFFF",
+    "$type": "color"
+   }
+  }
+ },
+ "surface": {
+  "$type": "color",
+  "$value": {
+   "appBg": {
+    "$value": "#03181C",
+    "$type": "color"
+   },
+   "appBgAlt": {
+    "$value": "#04252B",
+    "$type": "color"
+   },
+   "appSurface": {
+    "$value": "#0A3540",
+    "$type": "color"
+   },
+   "appRaised": {
+    "$value": "#0E4551",
+    "$type": "color"
+   },
+   "appLine": {
+    "$value": "#175562",
+    "$type": "color"
+   },
+   "onAppHigh": {
+    "$value": "#FFFFFF",
+    "$type": "color"
+   },
+   "onAppMid": {
+    "$value": "#AFCFD2",
+    "$type": "color"
+   },
+   "onAppLow": {
+    "$value": "#7EA6AB",
+    "$type": "color"
+   },
+   "onAppAccent": {
+    "$value": "#35E0BF",
+    "$type": "color"
+   },
+   "onAppWarm": {
+    "$value": "#E4834B",
+    "$type": "color"
+   },
+   "lightBg": {
+    "$value": "#EDF4F1",
+    "$type": "color"
+   },
+   "lightSurface": {
+    "$value": "#FFFFFF",
+    "$type": "color"
+   },
+   "lightLine": {
+    "$value": "#CFDDDB",
+    "$type": "color"
+   },
+   "onLightHigh": {
+    "$value": "#03181C",
+    "$type": "color"
+   },
+   "onLightMid": {
+    "$value": "#4E6A6C",
+    "$type": "color"
+   }
+  }
+ },
+ "series": {
+  "$type": "color",
+  "$value": {
+   "s1": {
+    "$value": "#35E0BF",
+    "$type": "color"
+   },
+   "s2": {
+    "$value": "#8FD3FF",
+    "$type": "color"
+   },
+   "s3": {
+    "$value": "#F2C14E",
+    "$type": "color"
+   },
+   "s4": {
+    "$value": "#F0A273",
+    "$type": "color"
+   },
+   "s5": {
+    "$value": "#C6B4F5",
+    "$type": "color"
+   }
+  }
+ },
+ "state": {
+  "$type": "color",
+  "$value": {
+   "ok": {
+    "$value": "#4FD98A",
+    "$type": "color"
+   },
+   "warn": {
+    "$value": "#F5C142",
+    "$type": "color"
+   },
+   "error": {
+    "$value": "#FF7A7A",
+    "$type": "color"
+   },
+   "okLight": {
+    "$value": "#14684A",
+    "$type": "color"
+   },
+   "warnLight": {
+    "$value": "#7C5300",
+    "$type": "color"
+   },
+   "errorLight": {
+    "$value": "#B32B2B",
+    "$type": "color"
+   }
+  }
+ },
+ "dimension": {
+  "space": {
+   "$type": "dimension",
+   "$value": {
+    "s0": {
+     "$value": {
+      "value": 4,
+      "unit": "px"
+     },
+     "$type": "dimension"
+    },
+    "s1": {
+     "$value": {
+      "value": 6,
+      "unit": "px"
+     },
+     "$type": "dimension"
+    },
+    "s2": {
+     "$value": {
+      "value": 8,
+      "unit": "px"
+     },
+     "$type": "dimension"
+    },
+    "s3": {
+     "$value": {
+      "value": 12,
+      "unit": "px"
+     },
+     "$type": "dimension"
+    },
+    "s4": {
+     "$value": {
+      "value": 16,
+      "unit": "px"
+     },
+     "$type": "dimension"
+    },
+    "s5": {
+     "$value": {
+      "value": 24,
+      "unit": "px"
+     },
+     "$type": "dimension"
+    },
+    "s6": {
+     "$value": {
+      "value": 32,
+      "unit": "px"
+     },
+     "$type": "dimension"
+    },
+    "s7": {
+     "$value": {
+      "value": 48,
+      "unit": "px"
+     },
+     "$type": "dimension"
+    },
+    "s8": {
+     "$value": {
+      "value": 64,
+      "unit": "px"
+     },
+     "$type": "dimension"
+    }
+   }
+  },
+  "radius": {
+   "$type": "dimension",
+   "$value": {
+    "none": {
+     "$value": {
+      "value": 0,
+      "unit": "px"
+     },
+     "$type": "dimension"
+    },
+    "xs": {
+     "$value": {
+      "value": 4,
+      "unit": "px"
+     },
+     "$type": "dimension"
+    },
+    "sm": {
+     "$value": {
+      "value": 8,
+      "unit": "px"
+     },
+     "$type": "dimension"
+    },
+    "md": {
+     "$value": {
+      "value": 12,
+      "unit": "px"
+     },
+     "$type": "dimension"
+    },
+    "lg": {
+     "$value": {
+      "value": 20,
+      "unit": "px"
+     },
+     "$type": "dimension"
+    },
+    "pill": {
+     "$value": {
+      "value": 999,
+      "unit": "px"
+     },
+     "$type": "dimension"
+    },
+    "mark": {
+     "$value": {
+      "value": 22.0,
+      "unit": "px"
+     },
+     "$type": "dimension"
+    }
+   }
+  },
+  "stroke": {
+   "$type": "dimension",
+   "$value": {
+    "hair": {
+     "$value": {
+      "value": 1,
+      "unit": "px"
+     },
+     "$type": "dimension"
+    },
+    "thin": {
+     "$value": {
+      "value": 1.5,
+      "unit": "px"
+     },
+     "$type": "dimension"
+    },
+    "regular": {
+     "$value": {
+      "value": 2,
+      "unit": "px"
+     },
+     "$type": "dimension"
+    },
+    "mark": {
+     "$value": {
+      "value": 44.0,
+      "unit": "px"
+     },
+     "$type": "dimension"
+    }
+   }
+  },
+  "text": {
+   "$type": "dimension",
+   "$value": {
+    "tm2": {
+     "$value": {
+      "value": 10.24,
+      "unit": "px"
+     },
+     "$type": "dimension"
+    },
+    "tm1": {
+     "$value": {
+      "value": 12.8,
+      "unit": "px"
+     },
+     "$type": "dimension"
+    },
+    "t0": {
+     "$value": {
+      "value": 16.0,
+      "unit": "px"
+     },
+     "$type": "dimension"
+    },
+    "t1": {
+     "$value": {
+      "value": 20.0,
+      "unit": "px"
+     },
+     "$type": "dimension"
+    },
+    "t2": {
+     "$value": {
+      "value": 25.0,
+      "unit": "px"
+     },
+     "$type": "dimension"
+    },
+    "t3": {
+     "$value": {
+      "value": 31.25,
+      "unit": "px"
+     },
+     "$type": "dimension"
+    },
+    "t4": {
+     "$value": {
+      "value": 39.06,
+      "unit": "px"
+     },
+     "$type": "dimension"
+    },
+    "t5": {
+     "$value": {
+      "value": 48.83,
+      "unit": "px"
+     },
+     "$type": "dimension"
+    },
+    "t6": {
+     "$value": {
+      "value": 61.04,
+      "unit": "px"
+     },
+     "$type": "dimension"
+    }
+   }
+  }
+ },
+ "motion": {
+  "$type": "duration",
+  "$value": {
+   "fast": {
+    "$value": "120ms",
+    "$type": "duration"
+   },
+   "base": {
+    "$value": "220ms",
+    "$type": "duration"
+   },
+   "slow": {
+    "$value": "400ms",
+    "$type": "duration"
+   },
+   "pour": {
+    "$value": "640ms",
+    "$type": "duration"
+   }
+  }
+ },
+ "typography": {
+  "$type": "fontFamily",
+  "$value": {
+   "latin": {
+    "$value": "Manrope",
+    "$type": "fontFamily"
+   },
+   "arabic": {
+    "$value": "IBM Plex Sans Arabic",
+    "$type": "fontFamily"
+   }
+  }
+ }
+}

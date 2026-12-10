@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- GTC v7 theme · windowSplashScreen* requires compileSdk 31+ -->
+<resources>
+    <style name="Theme.GTC" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/gtc_icon_ground</item>
+        <item name="android:statusBarColor">@color/gtc_brand_petrol</item>
+        <item name="android:navigationBarColor">@color/gtc_brand_deep</item>
+        <item name="android:windowSplashScreenBackground">@color/gtc_brand_petrol</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">@color/gtc_brand_deep</item>
+    </style>
+</resources>

@@ -1,0 +1,499 @@
+{
+ "global": {
+  "gtc/brand/petrol": {
+   "$type": "color",
+   "$value": "#04252B",
+   "$extensions": {
+    "com.figma": {
+     "scopes": [
+      "ALL_FILLS"
+     ]
+    }
+   }
+  },
+  "gtc/brand/deep": {
+   "$type": "color",
+   "$value": "#03181C",
+   "$extensions": {
+    "com.figma": {
+     "scopes": [
+      "ALL_FILLS"
+     ]
+    }
+   }
+  },
+  "gtc/brand/chalk": {
+   "$type": "color",
+   "$value": "#EDF4F1",
+   "$extensions": {
+    "com.figma": {
+     "scopes": [
+      "ALL_FILLS"
+     ]
+    }
+   }
+  },
+  "gtc/brand/mint": {
+   "$type": "color",
+   "$value": "#35E0BF",
+   "$extensions": {
+    "com.figma": {
+     "scopes": [
+      "ALL_FILLS"
+     ]
+    }
+   }
+  },
+  "gtc/brand/copper": {
+   "$type": "color",
+   "$value": "#A04A1A",
+   "$extensions": {
+    "com.figma": {
+     "scopes": [
+      "ALL_FILLS"
+     ]
+    }
+   }
+  },
+  "gtc/brand/copperLit": {
+   "$type": "color",
+   "$value": "#E4834B",
+   "$extensions": {
+    "com.figma": {
+     "scopes": [
+      "ALL_FILLS"
+     ]
+    }
+   }
+  },
+  "gtc/brand/white": {
+   "$type": "color",
+   "$value": "#FFFFFF",
+   "$extensions": {
+    "com.figma": {
+     "scopes": [
+      "ALL_FILLS"
+     ]
+    }
+   }
+  },
+  "gtc/surface/appBg": {
+   "$type": "color",
+   "$value": "#03181C",
+   "$extensions": {
+    "com.figma": {
+     "scopes": [
+      "ALL_FILLS"
+     ]
+    }
+   }
+  },
+  "gtc/surface/appBgAlt": {
+   "$type": "color",
+   "$value": "#04252B",
+   "$extensions": {
+    "com.figma": {
+     "scopes": [
+      "ALL_FILLS"
+     ]
+    }
+   }
+  },
+  "gtc/surface/appSurface": {
+   "$type": "color",
+   "$value": "#0A3540",
+   "$extensions": {
+    "com.figma": {
+     "scopes": [
+      "ALL_FILLS"
+     ]
+    }
+   }
+  },
+  "gtc/surface/appRaised": {
+   "$type": "color",
+   "$value": "#0E4551",
+   "$extensions": {
+    "com.figma": {
+     "scopes": [
+      "ALL_FILLS"
+     ]
+    }
+   }
+  },
+  "gtc/surface/appLine": {
+   "$type": "color",
+   "$value": "#175562",
+   "$extensions": {
+    "com.figma": {
+     "scopes": [
+      "ALL_FILLS"
+     ]
+    }
+   }
+  },
+  "gtc/surface/onAppHigh": {
+   "$type": "color",
+   "$value": "#FFFFFF",
+   "$extensions": {
+    "com.figma": {
+     "scopes": [
+      "ALL_FILLS"
+     ]
+    }
+   }
+  },
+  "gtc/surface/onAppMid": {
+   "$type": "color",
+   "$value": "#AFCFD2",
+   "$extensions": {
+    "com.figma": {
+     "scopes": [
+      "ALL_FILLS"
+     ]
+    }
+   }
+  },
+  "gtc/surface/onAppLow": {
+   "$type": "color",
+   "$value": "#7EA6AB",
+   "$extensions": {
+    "com.figma": {
+     "scopes": [
+      "ALL_FILLS"
+     ]
+    }
+   }
+  },
+  "gtc/surface/onAppAccent": {
+   "$type": "color",
+   "$value": "#35E0BF",
+   "$extensions": {
+    "com.figma": {
+     "scopes": [
+      "ALL_FILLS"
+     ]
+    }
+   }
+  },
+  "gtc/surface/onAppWarm": {
+   "$type": "color",
+   "$value": "#E4834B",
+   "$extensions": {
+    "com.figma": {
+     "scopes": [
+      "ALL_FILLS"
+     ]
+    }
+   }
+  },
+  "gtc/surface/lightBg": {
+   "$type": "color",
+   "$value": "#EDF4F1",
+   "$extensions": {
+    "com.figma": {
+     "scopes": [
+      "ALL_FILLS"
+     ]
+    }
+   }
+  },
+  "gtc/surface/lightSurface": {
+   "$type": "color",
+   "$value": "#FFFFFF",
+   "$extensions": {
+    "com.figma": {
+     "scopes": [
+      "ALL_FILLS"
+     ]
+    }
+   }
+  },
+  "gtc/surface/lightLine": {
+   "$type": "color",
+   "$value": "#CFDDDB",
+   "$extensions": {
+    "com.figma": {
+     "scopes": [
+      "ALL_FILLS"
+     ]
+    }
+   }
+  },
+  "gtc/surface/onLightHigh": {
+   "$type": "color",
+   "$value": "#03181C",
+   "$extensions": {
+    "com.figma": {
+     "scopes": [
+      "ALL_FILLS"
+     ]
+    }
+   }
+  },
+  "gtc/surface/onLightMid": {
+   "$type": "color",
+   "$value": "#4E6A6C",
+   "$extensions": {
+    "com.figma": {
+     "scopes": [
+      "ALL_FILLS"
+     ]
+    }
+   }
+  },
+  "gtc/series/s1": {
+   "$type": "color",
+   "$value": "#35E0BF",
+   "$extensions": {
+    "com.figma": {
+     "scopes": [
+      "ALL_FILLS"
+     ]
+    }
+   }
+  },
+  "gtc/series/s2": {
+   "$type": "color",
+   "$value": "#8FD3FF",
+   "$extensions": {
+    "com.figma": {
+     "scopes": [
+      "ALL_FILLS"
+     ]
+    }
+   }
+  },
+  "gtc/series/s3": {
+   "$type": "color",
+   "$value": "#F2C14E",
+   "$extensions": {
+    "com.figma": {
+     "scopes": [
+      "ALL_FILLS"
+     ]
+    }
+   }
+  },
+  "gtc/series/s4": {
+   "$type": "color",
+   "$value": "#F0A273",
+   "$extensions": {
+    "com.figma": {
+     "scopes": [
+      "ALL_FILLS"
+     ]
+    }
+   }
+  },
+  "gtc/series/s5": {
+   "$type": "color",
+   "$value": "#C6B4F5",
+   "$extensions": {
+    "com.figma": {
+     "scopes": [
+      "ALL_FILLS"
+     ]
+    }
+   }
+  },
+  "gtc/state/ok": {
+   "$type": "color",
+   "$value": "#4FD98A",
+   "$extensions": {
+    "com.figma": {
+     "scopes": [
+      "ALL_FILLS"
+     ]
+    }
+   }
+  },
+  "gtc/state/warn": {
+   "$type": "color",
+   "$value": "#F5C142",
+   "$extensions": {
+    "com.figma": {
+     "scopes": [
+      "ALL_FILLS"
+     ]
+    }
+   }
+  },
+  "gtc/state/error": {
+   "$type": "color",
+   "$value": "#FF7A7A",
+   "$extensions": {
+    "com.figma": {
+     "scopes": [
+      "ALL_FILLS"
+     ]
+    }
+   }
+  },
+  "gtc/state/okLight": {
+   "$type": "color",
+   "$value": "#14684A",
+   "$extensions": {
+    "com.figma": {
+     "scopes": [
+      "ALL_FILLS"
+     ]
+    }
+   }
+  },
+  "gtc/state/warnLight": {
+   "$type": "color",
+   "$value": "#7C5300",
+   "$extensions": {
+    "com.figma": {
+     "scopes": [
+      "ALL_FILLS"
+     ]
+    }
+   }
+  },
+  "gtc/state/errorLight": {
+   "$type": "color",
+   "$value": "#B32B2B",
+   "$extensions": {
+    "com.figma": {
+     "scopes": [
+      "ALL_FILLS"
+     ]
+    }
+   }
+  },
+  "gtc/space/s0": {
+   "$type": "dimension",
+   "$value": "4px"
+  },
+  "gtc/space/s1": {
+   "$type": "dimension",
+   "$value": "6px"
+  },
+  "gtc/space/s2": {
+   "$type": "dimension",
+   "$value": "8px"
+  },
+  "gtc/space/s3": {
+   "$type": "dimension",
+   "$value": "12px"
+  },
+  "gtc/space/s4": {
+   "$type": "dimension",
+   "$value": "16px"
+  },
+  "gtc/space/s5": {
+   "$type": "dimension",
+   "$value": "24px"
+  },
+  "gtc/space/s6": {
+   "$type": "dimension",
+   "$value": "32px"
+  },
+  "gtc/space/s7": {
+   "$type": "dimension",
+   "$value": "48px"
+  },
+  "gtc/space/s8": {
+   "$type": "dimension",
+   "$value": "64px"
+  },
+  "gtc/radius/none": {
+   "$type": "dimension",
+   "$value": "0px"
+  },
+  "gtc/radius/xs": {
+   "$type": "dimension",
+   "$value": "4px"
+  },
+  "gtc/radius/sm": {
+   "$type": "dimension",
+   "$value": "8px"
+  },
+  "gtc/radius/md": {
+   "$type": "dimension",
+   "$value": "12px"
+  },
+  "gtc/radius/lg": {
+   "$type": "dimension",
+   "$value": "20px"
+  },
+  "gtc/radius/pill": {
+   "$type": "dimension",
+   "$value": "999px"
+  },
+  "gtc/radius/mark": {
+   "$type": "dimension",
+   "$value": "22.0px"
+  },
+  "gtc/stroke/hair": {
+   "$type": "dimension",
+   "$value": "1px"
+  },
+  "gtc/stroke/thin": {
+   "$type": "dimension",
+   "$value": "1.5px"
+  },
+  "gtc/stroke/regular": {
+   "$type": "dimension",
+   "$value": "2px"
+  },
+  "gtc/stroke/mark": {
+   "$type": "dimension",
+   "$value": "44.0px"
+  },
+  "gtc/text/tm2": {
+   "$type": "dimension",
+   "$value": "10.24px"
+  },
+  "gtc/text/tm1": {
+   "$type": "dimension",
+   "$value": "12.8px"
+  },
+  "gtc/text/t0": {
+   "$type": "dimension",
+   "$value": "16.0px"
+  },
+  "gtc/text/t1": {
+   "$type": "dimension",
+   "$value": "20.0px"
+  },
+  "gtc/text/t2": {
+   "$type": "dimension",
+   "$value": "25.0px"
+  },
+  "gtc/text/t3": {
+   "$type": "dimension",
+   "$value": "31.25px"
+  },
+  "gtc/text/t4": {
+   "$type": "dimension",
+   "$value": "39.06px"
+  },
+  "gtc/text/t5": {
+   "$type": "dimension",
+   "$value": "48.83px"
+  },
+  "gtc/text/t6": {
+   "$type": "dimension",
+   "$value": "61.04px"
+  },
+  "gtc/motion/fast": {
+   "$type": "duration",
+   "$value": "120ms"
+  },
+  "gtc/motion/base": {
+   "$type": "duration",
+   "$value": "220ms"
+  },
+  "gtc/motion/slow": {
+   "$type": "duration",
+   "$value": "400ms"
+  },
+  "gtc/motion/pour": {
+   "$type": "duration",
+   "$value": "640ms"
+  }
+ }
+}

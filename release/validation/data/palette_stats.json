@@ -1,0 +1,17 @@
+{
+ "method": "dominant border-ring colour per icon, quantised to 24-step buckets, mapped to a named family; the mark's own ground is #04252B (near-black petrol)",
+ "generated": "2026-07-14T00:00:00Z",
+ "corpus_size": 57,
+ "families": {
+  "white / light grey": 25,
+  "near-black": 12,
+  "navy / blue": 12,
+  "green": 3,
+  "mixed / illustrative": 2,
+  "red / orange": 2,
+  "grey": 1
+ },
+ "share_dark_grounds": 0.211,
+ "gtc_family": "near-black",
+ "reading": "25 of 57 icons (44 %) sit on a white / light grey ground; 25 of 57 (44 %) are dark. The mark uses a dark ground, so its distinctiveness has to be carried by structure — the gauge and its level — not by hue."
+}

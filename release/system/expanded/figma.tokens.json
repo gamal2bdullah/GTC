@@ -1,0 +1,94 @@
+{
+  "global": {
+    "petrol": {
+      "value": "#04252B",
+      "type": "color"
+    },
+    "deep": {
+      "value": "#03181C",
+      "type": "color"
+    },
+    "chalk": {
+      "value": "#EDF4F1",
+      "type": "color"
+    },
+    "mint": {
+      "value": "#35E0BF",
+      "type": "color"
+    },
+    "copper": {
+      "value": "#A04A1A",
+      "type": "color"
+    },
+    "copper-lit": {
+      "value": "#E4834B",
+      "type": "color"
+    },
+    "white": {
+      "value": "#FFFFFF",
+      "type": "color"
+    },
+    "space-s0": {
+      "value": "4",
+      "type": "spacing"
+    },
+    "space-s1": {
+      "value": "6",
+      "type": "spacing"
+    },
+    "space-s2": {
+      "value": "8",
+      "type": "spacing"
+    },
+    "space-s3": {
+      "value": "12",
+      "type": "spacing"
+    },
+    "space-s4": {
+      "value": "16",
+      "type": "spacing"
+    },
+    "space-s5": {
+      "value": "24",
+      "type": "spacing"
+    },
+    "space-s6": {
+      "value": "32",
+      "type": "spacing"
+    },
+    "space-s7": {
+      "value": "48",
+      "type": "spacing"
+    },
+    "space-s8": {
+      "value": "64",
+      "type": "spacing"
+    },
+    "radius-none": {
+      "value": "0",
+      "type": "borderRadius"
+    },
+    "radius-xs": {
+      "value": "4",
+      "type": "borderRadius"
+    },
+    "radius-sm": {
+      "value": "8",
+      "type": "borderRadius"
+    },
+    "radius-md": {
+      "value": "12",
+      "type": "borderRadius"
+    },
+    "radius-lg": {
+      "value": "20",
+      "type": "borderRadius"
+    },
+    "radius-mark": {
+      "value": "22.0",
+      "type": "borderRadius"
+    }
+  },
+  "light": {},
+  "dark": {}
+}

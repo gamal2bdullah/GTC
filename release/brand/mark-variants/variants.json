@@ -1,0 +1,74 @@
+{
+  "variants": [
+    {
+      "file": "gtc-01-primary-on-petrol.svg",
+      "ground": "#04252B",
+      "ink": "#FFFFFF",
+      "liquid": "#35E0BF",
+      "mono": false
+    },
+    {
+      "file": "gtc-02-reverse-on-deep.svg",
+      "ground": "#03181C",
+      "ink": "#FFFFFF",
+      "liquid": "#35E0BF",
+      "mono": false
+    },
+    {
+      "file": "gtc-03-on-chalk.svg",
+      "ground": "#EDF4F1",
+      "ink": "#04252B",
+      "liquid": "#35E0BF",
+      "mono": false
+    },
+    {
+      "file": "gtc-04-on-white.svg",
+      "ground": "#FFFFFF",
+      "ink": "#04252B",
+      "liquid": "#35E0BF",
+      "mono": false
+    },
+    {
+      "file": "gtc-05-copper-on-chalk.svg",
+      "ground": "#EDF4F1",
+      "ink": "#A04A1A",
+      "liquid": "#A04A1A",
+      "mono": false
+    },
+    {
+      "file": "gtc-06-copper-lit-on-petrol.svg",
+      "ground": "#04252B",
+      "ink": "#E4834B",
+      "liquid": "#E4834B",
+      "mono": false
+    },
+    {
+      "file": "gtc-07-monochrome-white.svg",
+      "ground": "#04252B",
+      "ink": "#FFFFFF",
+      "liquid": "#FFFFFF",
+      "mono": true
+    },
+    {
+      "file": "gtc-08-monochrome-petrol.svg",
+      "ground": "#EDF4F1",
+      "ink": "#04252B",
+      "liquid": "#04252B",
+      "mono": true
+    },
+    {
+      "file": "gtc-09-blank-1c-on-mint.svg",
+      "ground": "#35E0BF",
+      "ink": "#03181C",
+      "liquid": "#03181C",
+      "mono": true
+    },
+    {
+      "file": "gtc-10-knockout-on-copper.svg",
+      "ground": "#A04A1A",
+      "ink": "#FFFFFF",
+      "liquid": "#FFFFFF",
+      "mono": true
+    }
+  ]
+}

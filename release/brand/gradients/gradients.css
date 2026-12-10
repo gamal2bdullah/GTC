@@ -1,0 +1,5 @@
+/* GTC v6 · the only permitted gradients: each is one stop pair, no third colour */
+.gtc-pour { background: linear-gradient(180deg, #35E0BF 0%, #0E7F6C 100%); }   /* the liquid, at rest */
+.gtc-shade { background: linear-gradient(180deg, #04252B 0%, #03181C 100%); }   /* the ground, deepening downward */
+.gtc-copper { background: linear-gradient(180deg, #E4834B 0%, #A04A1A 100%); }   /* the scale's warm edge */
+.gtc-halo { background: radial-gradient(62% 62% at 50% 42%, #35E0BF 0%, #04252B 100%); }   /* a lit counter, on petrol */

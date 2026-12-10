@@ -1,0 +1,109 @@
+{
+  "$comment": "GTC v6 \u00b7 component tokens \u2014 every value resolves to a primitive in tokens.json",
+  "button": {
+    "height": {
+      "sm": 32,
+      "md": 38,
+      "lg": 48
+    },
+    "radius": 8,
+    "padX": 16,
+    "gap": 8,
+    "label": {
+      "md": 12
+    },
+    "focus": {
+      "width": 1.5,
+      "offset": 4,
+      "colour": "mint"
+    },
+    "primary": {
+      "bg": "mint",
+      "fg": "deep",
+      "hover": "#5CEAD0",
+      "press": "#1DBFA2",
+      "disabled": "#C9D8D6"
+    },
+    "secondary": {
+      "border": "mint",
+      "hover": "#5CEAD0",
+      "press": "#1DBFA2"
+    },
+    "ghost": {
+      "fg": "on-app-mid",
+      "hover": "mint"
+    }
+  },
+  "field": {
+    "height": 40,
+    "radius": 8,
+    "padX": 14,
+    "label": 11.5,
+    "border": {
+      "rest": "#CFDDDB",
+      "focus": "mint",
+      "error": "#C0453A"
+    },
+    "message": {
+      "size": 9,
+      "gap": 8
+    }
+  },
+  "gauge": {
+    "ring": {
+      "pen": "16 % of radius"
+    },
+    "fill": "by area, mark3.chord()",
+    "levels": [
+      0,
+      25,
+      50,
+      62,
+      100
+    ],
+    "track": "#175562",
+    "liquid": "mint"
+  },
+  "chip": {
+    "height": 30,
+    "radius": 15,
+    "padX": 12,
+    "on": "mint",
+    "off": "#FFFFFF"
+  },
+  "toggle": {
+    "w": 48,
+    "h": 26,
+    "knob": 10,
+    "on": "mint",
+    "off": "#CFDDDB"
+  },
+  "slider": {
+    "track": 4,
+    "knob": 9,
+    "radius": 2
+  },
+  "badge": {
+    "h": 24,
+    "radius": 12,
+    "dot": 3.4,
+    "tint": 0.18,
+    "states": {
+      "ok": "teal",
+      "warn": "amber",
+      "error": "#C0453A"
+    }
+  },
+  "card": {
+    "pad": 16,
+    "gap": 12,
+    "radius": 16,
+    "title": 12.5,
+    "number": 22
+  },
+  "row": {
+    "height": 32,
+    "hair": 1,
+    "state": "dot + word"
+  }
+}

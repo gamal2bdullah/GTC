@@ -1,0 +1,29 @@
+{
+ "method": "machine silhouette distance from the mark (rendered at each size) to the nearest corpus icon; a proxy for machine identifiability, NOT a human recognition test",
+ "generated": "2026-07-14T00:00:00Z",
+ "n": 57,
+ "per_size": {
+  "256": {
+   "min_combined_to_corpus": 0.4684,
+   "n": 57
+  },
+  "128": {
+   "min_combined_to_corpus": 0.4655,
+   "n": 57
+  },
+  "64": {
+   "min_combined_to_corpus": 0.442,
+   "n": 57
+  },
+  "48": {
+   "min_combined_to_corpus": 0.4378,
+   "n": 57
+  },
+  "32": {
+   "min_combined_to_corpus": 0.4218,
+   "n": 57
+  }
+ },
+ "threshold_confusable": 0.15,
+ "confusable_at_any_size": false
+}
