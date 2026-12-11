@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GamalTankCalc</string>
+    <string name="app_subtitle">Industrial Tank Geometry &amp; Volume Engineering</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_projects">Projects</string>
+    <string name="nav_tanks">Tanks</string>
+    <string name="nav_workspace">Calculate</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_settings">Settings</string>
+    <string name="non_certified_notice">Geometric engineering calculation via GamalTankCalc V4 model — not a legal calibration certificate.</string>
+</resources>

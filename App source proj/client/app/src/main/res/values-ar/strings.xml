@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">جمال لحساب الخزانات</string>
+    <string name="app_subtitle">الهندسة الدقيقة لسعة الخزانات وحجم السوائل</string>
+    <string name="nav_dashboard">الرئيسية</string>
+    <string name="nav_projects">المشاريع</string>
+    <string name="nav_tanks">الخزانات</string>
+    <string name="nav_workspace">الحساب</string>
+    <string name="nav_reports">التقارير</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="non_certified_notice">حساب هندسي وفق نموذج GamalTankCalc V4 — ليس شهادة معايرة رسمية أو قانونية.</string>
+</resources>

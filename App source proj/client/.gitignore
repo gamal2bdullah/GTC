@@ -1,0 +1,12 @@
+.gradle/
+**/build/
+local.properties
+*.iml
+.idea/
+.DS_Store
+.kotlin/
+
+# Release signing material (never commit)
+keystore.properties
+*.keystore
+delivery-v4.1.0/

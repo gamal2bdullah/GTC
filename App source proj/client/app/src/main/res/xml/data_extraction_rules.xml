@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Android 12+ (API 31) split backup into cloud backup and device transfer.
+
+  The session blob is excluded from both: it is bound to this device's Keystore
+  key. install_id.dat stays eligible in both, for the same reason as in
+  backup_rules.xml — it identifies the install, not the user.
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="file" path="auth/auth_session.bin" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="file" path="auth/auth_session.bin" />
+    </device-transfer>
+</data-extraction-rules>

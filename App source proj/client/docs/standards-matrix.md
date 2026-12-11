@@ -1,0 +1,26 @@
+# Standards & Metrology Boundaries Matrix — GamalTankCalc V4
+
+**Document version:** `1.0`  
+**Status:** Bounded Field-Survey Support Only — **No Automatic Legal Metrology or Custody-Transfer Certification Claims**
+
+## 1. Governing Policy
+
+1. GamalTankCalc V4 strictly separates:
+   - **Geometric Tank Analysis (`:core:calculation-engine`):** Mathematical volume, area, and mass calculations of idealized geometric models.
+   - **Calibration-Support Field Records (`CalibrationJob` workflow):** Structured recording of field strapping observations, shell courses, gauge instruments, reference conditions, and linear thermal shell correction factors to produce a **draft survey capacity table** for engineering review.
+   - **Static Petroleum Quantity Corrections (VCF/CTL/CPL):** Excluded from V4.0.0 baseline (`UNSUPPORTED`).
+2. **Prohibited Language Enforcement:** No UI screen, dialog, PDF, XLSX, or CSV report may output `"Certified"`, `"Approved"`, `"Officially Calibrated"`, `"Custody-Transfer Accurate"`, `"API Compliant"`, `"ISO Compliant"`, or `"OIML Certified"`. Automated tests verify the absence of prohibited compliance claims in generated reports.
+3. **Copyright Compliance:** Zero copyrighted text, tables, or figures from ISO, API, OIML, or NIST publications are included in source code or assets.
+
+## 2. Standards Reference & Implementation Matrix
+
+| Standard Identifier & Edition | Domain Scope | V4.0.0 Implementation Status | Included Capabilities in V4.0.0 | Excluded Clauses / Limitations | Permitted Report Wording |
+|---|---|---|---|---|---|
+| **OIML R 71:2008** (*Fixed storage tanks — General requirements*) | General metrological & construction metadata for fixed liquid storage tanks | `PARTIALLY_IMPLEMENTED` (Metadata checklist only) | Captures tank tag, nominal capacity, reference gauge point, deadwood/residual note, datum plate info, and unsigned review block | Legal pattern approval, maximum permissible error certification, hydrostatic deformation testing | *"Tank metadata structured with reference to OIML R 71:2008 general tank data categories; not a legal metrology certificate."* |
+| **ISO 7507-1:2003** (*Petroleum and liquid petroleum products — Calibration of vertical cylindrical tanks — Part 1: Strapping method*) | Upright cylindrical tanks calibrated by external circumference strapping | `PARTIALLY_IMPLEMENTED` (Draft multi-course strapping worksheet) | Records shell course heights, measured external circumferences, plate thickness per course, strapping tape tension/thermal notes, and computes course-by-course draft internal radii $R_i = \frac{C_i}{2\pi} - t_i$ with optional linear shell thermal factor $1 + 2\alpha_{\text{shell}}(T - T_{\text{ref}})$ | Liquid head hydrostatic shell expansion per course, floating-roof displacement zones, bottom floor survey irregular contour integration, certified uncertainty budget | *"Draft multi-course strapping capacity table computed from user-recorded course circumferences (workflow mapped to ISO 7507-1:2003 / API MPMS 2.2A concepts); independent specialist verification required."* |
+| **API MPMS Chapter 2.2A (2nd Ed., Nov 2019)** (*Manual Strapping Method*) | Upright cylindrical tanks | `PARTIALLY_IMPLEMENTED` (Shared draft strapping capture with ISO 7507-1) | Course circumference, plate thickness, tape ID/calibration metadata, reference temperature | Full API table rounding/custody-transfer corrections, floating roof, shell hydrostatic head expansion | Same bounded draft strapping wording as above |
+| **ISO 12917-1:2017 + Amd 1:2025** (*Horizontal cylindrical tanks — Manual methods*) | Nominally horizontal cylindrical tanks | `PARTIALLY_IMPLEMENTED` (Field observation & tilt survey capture) | Captures measured internal/external diameter, shell length, head type, measured installation tilt/slope, gauge location, and links to V4 inclined geometric solver | Internal deformation corrections, hydrostatic bulging, legal calibration sign-off | *"Draft horizontal tank survey record; geometric capacity evaluated at recorded tilt angle; independent review required."* |
+| **API MPMS Ch. 2.2B / 2.2C / 2.2D** (*Optical Reference Line, Optical Triangulation, EODR*) | Upright cylindrical optical/laser surveys | `PLANNED_FOR_LATER_4X` / `UNSUPPORTED` | Visible as unavailable in Calibration Method picker with clear scope explanation | All station reduction & optical/laser processing | Blocked from generating output |
+| **API MPMS Ch. 2.2E / 2.2F** (*Horizontal Tank Calibration*) | Petroleum horizontal tanks | `PLANNED_FOR_LATER_4X` | Roadmap reference only | Full standard procedure | Blocked from generating output |
+| **API MPMS Ch. 12.1.1** (*Calculation of Static Petroleum Quantities — Upright Cylindrical Tanks & Marine Vessels*) | Gross Standard Volume / Net Standard Volume (CTL, CPL, S&W, OBQ/ROB) | `UNSUPPORTED` (Separate future module) | Explicitly excluded so geometric volumes are never confused with standard-temperature net oil quantities | VCF/API MPMS Ch. 11.1 tables, free water, sediment, marine trim/list | Blocked from generating output |
+| **NIST Handbook 44 (2026 Ed.)** | U.S. commercial weighing & measuring devices | `UNSUPPORTED` (Reference note only) | Documented boundary note only | Jurisdictional U.S. weights-and-measures verification | Not claimed |

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Android 11 (API 30) and below: what Auto Backup may copy to Google's servers.
+
+  auth/auth_session.bin is the Keystore-encrypted session blob. Its key never
+  leaves the device, so a backed-up copy is undecryptable on any other device —
+  restoring it would produce a corrupt session store, and in the worst case a
+  token that a fresh install cannot read. Exclude it.
+
+  install_id.dat is deliberately NOT excluded: it is the device identity, not a
+  credential. Restoring it after a device replacement is desirable, so the user
+  keeps their existing device slot instead of consuming a new one.
+-->
+<full-backup-content>
+    <exclude domain="file" path="auth/auth_session.bin" />
+</full-backup-content>
