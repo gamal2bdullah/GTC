@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<paths>
-    <files-path
-        name="exported_reports"
-        path="exports/" />
-    <cache-path
-        name="shared_packages"
-        path="packages/" />
-</paths>
